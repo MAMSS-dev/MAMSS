@@ -22,7 +22,8 @@ target parameter.
 
 ## Details
 
-Note that an alternative is to use [fut.arm.simple](fut.arm.simple.md)
+Note that an alternative is to use
+[fut.arm.simple](https://mamss-dev.github.io/MAMSS/reference/fut.arm.simple.md)
 with NA limits at the looks without stopping.
 
 ## Examples

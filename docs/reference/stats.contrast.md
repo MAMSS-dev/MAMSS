@@ -23,7 +23,8 @@ stats.contrast(
 - data:
 
   the 'MAMSS' ingredient '`data`', a data frame containing the variables
-  described in arguments '`model`' and '`var`' of [mamss](mamss.md).
+  described in arguments '`model`' and '`var`' of
+  [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md).
 
 - outcome:
 
@@ -44,7 +45,8 @@ stats.contrast(
 
   an optional model formula, whose coefficients must match the column
   names of `contrast`. Default to `outcome ~ group`. Use the mu formula
-  of [mamss](mamss.md) when it includes covariates (e.g. ANCOVA).
+  of [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md) when
+  it includes covariates (e.g. ANCOVA).
 
 - sigma:
 
@@ -60,7 +62,9 @@ stats.contrast(
 
   a logical indicating if the absolute values of the test statistics
   should be returned (two-sided tests, like all pairwise comparisons
-  with [eff.arm.simple](eff.arm.simple.md)). Default `FALSE`.
+  with
+  [eff.arm.simple](https://mamss-dev.github.io/MAMSS/reference/eff.arm.simple.md)).
+  Default `FALSE`.
 
 ## Value
 
@@ -70,7 +74,8 @@ stats.contrast returns a vector of test statistics, one per row of
 ## Details
 
 For each target row \\\mathbf{c}^\top\\ of the contrast matrix
-\\\mathbf{C}\\ (see argument `which` of [mamss](mamss.md)), the test
+\\\mathbf{C}\\ (see argument `which` of
+[mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md)), the test
 statistic is computed as: \$\$T = \frac{\mathbf{c}^\top
 \hat{\boldsymbol{\beta}} - \theta_0}{\sqrt{\mathbf{c}^\top \mathbf{V}
 \mathbf{c}}}\$\$ where:

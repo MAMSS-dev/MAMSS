@@ -55,25 +55,25 @@ MAMSS can be used in two main ways:
 Explore the documentation by topic (the tags `[S]`, `[NI]` and `[E]`
 respectively denote *Superiority*, *Non-Inferiority* and *Equivalence*):
 
-| Category                                   | Design / Topic                                                    | Vignette                                                                 | Source                                  |
-|:-------------------------------------------|:------------------------------------------------------------------|:-------------------------------------------------------------------------|:----------------------------------------|
-| **General**                                | Core components of a `MAMSS` simulation                           | [MAMSS ingredients](articles/web_only/ingredients.md)                    |                                         |
-|                                            | Specifying outcome models with `gamlss`                           | [gamlss distributions](articles/web_only/gamlss.md)                      |                                         |
-|                                            | Running simulations across cores and HPC clusters                 | [Parallel and cluster computation](articles/web_only/parallelisation.md) |                                         |
-| **Sample size calculation**                | Two-arm single-stage difference in means `[S]`                    | [Gaussian SSC](articles/web_only/ssc-gaussian.md)                        |                                         |
-|                                            | Three-arm three-stage Cox regression `[S]`                        | [Weibull / Cox SSC](articles/web_only/ssc-weibull.md)                    | *\[1\]*                                 |
-| **Multi-Arm Single-Stage (Fixed)**         | Shared control — Continuous endpoint (Dunnett test) `[S]`         | [Dunnett test](articles/web_only/mass-dunnett.md)                        | *\[1\]* *\[2\]* *\[3\]* *\[4\]* *\[5\]* |
-|                                            | Shared control — Count endpoint (negative binomial) `[NI]`        | [Negative binomial NI](articles/web_only/ni-negbin.md)                   | *\[6\]* *\[7\]*                         |
-|                                            | All pairwise comparisons — Continuous endpoint `[S]`              | [All pairwise contrasts](articles/web_only/mass-pairwise.md)             | *\[4\]* *\[8\]* *\[9\]* *\[10\]*        |
-| **Two-Arm Multi-Stage (Group-Sequential)** | Binary endpoint `[S+E]`                                           | [GSD binary](articles/web_only/gsd-binary.md)                            | *\[11\]* *\[12\]* *\[13\]*              |
-|                                            | Count endpoint `[S]`                                              | [GSD count](articles/web_only/gsd-count.md)                              | *\[6\]*                                 |
-|                                            | Continuous endpoint `[S+E]`                                       | [GSD continuous](articles/web_only/gsd-continuous.md)                    | *\[13\]* *\[14\]* *\[15\]*              |
-| **Multi-Arm Multi-Stage**                  | Shared control — Binary endpoints `[S]`                           | [MAMS binary](articles/web_only/mams-binary.md)                          | *\[16\]*                                |
-|                                            | Shared control — Count endpoints `[S]`                            | [MAMS count](articles/web_only/mams-count.md)                            | *\[16\]*                                |
-|                                            | Shared control — Continuous (Drop-The-Losers) `[S]`               | [MAMS Drop-The-Losers](articles/web_only/mams-dtl.md)                    | *\[1\]* *\[17\]*                        |
-|                                            | Shared control — Continuous (Simultaneous stopping) `[S]`         | [MAMS simultaneous](articles/web_only/mams-simultaneous.md)              | *\[1\]* *\[3\]* *\[18\]*                |
-|                                            | Shared control — Continuous (Simultaneous stopping, ANCOVA) `[S]` | [MAMS ANCOVA](articles/web_only/ancova.md)                               | *\[1\]* *\[19\]*                        |
-|                                            | All pairwise comparisons — MAMSAP `[S]`                           | [MAMSAP](articles/web_only/mams-mamsap.md)                               | *\[18\]* *\[20\]*                       |
+| Category                                   | Design / Topic                                                    | Vignette                                                                                                   | Source                                  |
+|:-------------------------------------------|:------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------|:----------------------------------------|
+| **General**                                | Core components of a `MAMSS` simulation                           | [MAMSS ingredients](https://mamss-dev.github.io/MAMSS/articles/web_only/ingredients.md)                    |                                         |
+|                                            | Specifying outcome models with `gamlss`                           | [gamlss distributions](https://mamss-dev.github.io/MAMSS/articles/web_only/gamlss.md)                      |                                         |
+|                                            | Running simulations across cores and HPC clusters                 | [Parallel and cluster computation](https://mamss-dev.github.io/MAMSS/articles/web_only/parallelisation.md) |                                         |
+| **Sample size calculation**                | Two-arm single-stage difference in means `[S]`                    | [Gaussian SSC](https://mamss-dev.github.io/MAMSS/articles/web_only/ssc-gaussian.md)                        |                                         |
+|                                            | Three-arm three-stage Cox regression `[S]`                        | [Weibull / Cox SSC](https://mamss-dev.github.io/MAMSS/articles/web_only/ssc-weibull.md)                    | *\[1\]*                                 |
+| **Multi-Arm Single-Stage (Fixed)**         | Shared control — Continuous endpoint (Dunnett test) `[S]`         | [Dunnett test](https://mamss-dev.github.io/MAMSS/articles/web_only/mass-dunnett.md)                        | *\[1\]* *\[2\]* *\[3\]* *\[4\]* *\[5\]* |
+|                                            | Shared control — Count endpoint (negative binomial) `[NI]`        | [Negative binomial NI](https://mamss-dev.github.io/MAMSS/articles/web_only/ni-negbin.md)                   | *\[6\]* *\[7\]*                         |
+|                                            | All pairwise comparisons — Continuous endpoint `[S]`              | [All pairwise contrasts](https://mamss-dev.github.io/MAMSS/articles/web_only/mass-pairwise.md)             | *\[4\]* *\[8\]* *\[9\]* *\[10\]*        |
+| **Two-Arm Multi-Stage (Group-Sequential)** | Binary endpoint `[S+E]`                                           | [GSD binary](https://mamss-dev.github.io/MAMSS/articles/web_only/gsd-binary.md)                            | *\[11\]* *\[12\]* *\[13\]*              |
+|                                            | Count endpoint `[S]`                                              | [GSD count](https://mamss-dev.github.io/MAMSS/articles/web_only/gsd-count.md)                              | *\[6\]*                                 |
+|                                            | Continuous endpoint `[S+E]`                                       | [GSD continuous](https://mamss-dev.github.io/MAMSS/articles/web_only/gsd-continuous.md)                    | *\[13\]* *\[14\]* *\[15\]*              |
+| **Multi-Arm Multi-Stage**                  | Shared control — Binary endpoints `[S]`                           | [MAMS binary](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-binary.md)                          | *\[16\]*                                |
+|                                            | Shared control — Count endpoints `[S]`                            | [MAMS count](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-count.md)                            | *\[16\]*                                |
+|                                            | Shared control — Continuous (Drop-The-Losers) `[S]`               | [MAMS Drop-The-Losers](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-dtl.md)                    | *\[1\]* *\[17\]*                        |
+|                                            | Shared control — Continuous (Simultaneous stopping) `[S]`         | [MAMS simultaneous](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-simultaneous.md)              | *\[1\]* *\[3\]* *\[18\]*                |
+|                                            | Shared control — Continuous (Simultaneous stopping, ANCOVA) `[S]` | [MAMS ANCOVA](https://mamss-dev.github.io/MAMSS/articles/web_only/ancova.md)                               | *\[1\]* *\[19\]*                        |
+|                                            | All pairwise comparisons — MAMSAP `[S]`                           | [MAMSAP](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-mamsap.md)                               | *\[18\]* *\[20\]*                       |
 
 ## References
 
@@ -157,72 +157,85 @@ pak::pak("MAMSS-dev/MAMSS")
 
 ## All functions
 
-- [`alloc.fixed()`](alloc.fixed.md) : Exact allocation function
-- [`dropout.logit()`](dropout.logit.md) : Logistic dropout function
-- [`eff.arm.holm()`](eff.arm.holm.md) : Holm step-down arm efficacy stop
-- [`eff.arm.nostop()`](eff.arm.nostop.md) : No arm-specific efficacy
-  stop
-- [`eff.arm.simple()`](eff.arm.simple.md) : Simple arm efficacy stop
-- [`eff.trial.all()`](eff.trial.all.md) : Trial efficacy stop when all
-  arms are effective
-- [`eff.trial.any()`](eff.trial.any.md) : Trial efficacy stop when at
-  least one arm is effective
-- [`fut.arm.dtl()`](fut.arm.dtl.md) : 'Drop the loser' arm futility stop
-- [`fut.arm.nostop()`](fut.arm.nostop.md) : No arm-specific futility
-  stop
-- [`fut.arm.simple()`](fut.arm.simple.md) : Simple arm futility stop
-- [`fut.trial.all()`](fut.trial.all.md) : Trial futility stop when all
-  arms are futile
-- [`mamss()`](mamss.md) : Simulation of multi-arm multi-stage trials
-- [`mamss.combine()`](mamss.combine.md) : Combines outputs generated by
-  mamss
-- [`plot(`*`<mamss>`*`)`](plot.mamss.md) : Plot function for 'MAMSS'
-  outputs
-- [`print(`*`<mamss>`*`)`](print.mamss.md) : Print function for MAMSS
-  outputs
-- [`print(`*`<summary.mamss>`*`)`](print.summary.mamss.md) : Print
-  function for 'summary.mamss' objects
-- [`stats.contrast()`](stats.contrast.md) : Z or t test statistics of
-  linear contrasts
-- [`stats.ptest()`](stats.ptest.md) : Z test statistics for the
-  difference in two proportions
-- [`stats.ttest()`](stats.ttest.md) : T test statistics (common sigma
-  unknown)
-- [`stats.welch()`](stats.welch.md) : Welch test statistics (unequal
-  variances)
-- [`stats.ztest()`](stats.ztest.md) : Z test statistics (sigma known)
-- [`summary(`*`<mamss>`*`)`](summary.mamss.md) : Summary function for
-  'MAMSS' outputs
+- [`alloc.fixed()`](https://mamss-dev.github.io/MAMSS/reference/alloc.fixed.md)
+  : Exact allocation function
+- [`dropout.logit()`](https://mamss-dev.github.io/MAMSS/reference/dropout.logit.md)
+  : Logistic dropout function
+- [`eff.arm.holm()`](https://mamss-dev.github.io/MAMSS/reference/eff.arm.holm.md)
+  : Holm step-down arm efficacy stop
+- [`eff.arm.nostop()`](https://mamss-dev.github.io/MAMSS/reference/eff.arm.nostop.md)
+  : No arm-specific efficacy stop
+- [`eff.arm.simple()`](https://mamss-dev.github.io/MAMSS/reference/eff.arm.simple.md)
+  : Simple arm efficacy stop
+- [`eff.trial.all()`](https://mamss-dev.github.io/MAMSS/reference/eff.trial.all.md)
+  : Trial efficacy stop when all arms are effective
+- [`eff.trial.any()`](https://mamss-dev.github.io/MAMSS/reference/eff.trial.any.md)
+  : Trial efficacy stop when at least one arm is effective
+- [`fut.arm.dtl()`](https://mamss-dev.github.io/MAMSS/reference/fut.arm.dtl.md)
+  : 'Drop the loser' arm futility stop
+- [`fut.arm.nostop()`](https://mamss-dev.github.io/MAMSS/reference/fut.arm.nostop.md)
+  : No arm-specific futility stop
+- [`fut.arm.simple()`](https://mamss-dev.github.io/MAMSS/reference/fut.arm.simple.md)
+  : Simple arm futility stop
+- [`fut.trial.all()`](https://mamss-dev.github.io/MAMSS/reference/fut.trial.all.md)
+  : Trial futility stop when all arms are futile
+- [`mamss()`](https://mamss-dev.github.io/MAMSS/reference/mamss.md) :
+  Simulation of multi-arm multi-stage trials
+- [`mamss.combine()`](https://mamss-dev.github.io/MAMSS/reference/mamss.combine.md)
+  : Combines outputs generated by mamss
+- [`plot(`*`<mamss>`*`)`](https://mamss-dev.github.io/MAMSS/reference/plot.mamss.md)
+  : Plot function for 'MAMSS' outputs
+- [`print(`*`<mamss>`*`)`](https://mamss-dev.github.io/MAMSS/reference/print.mamss.md)
+  : Print function for MAMSS outputs
+- [`print(`*`<summary.mamss>`*`)`](https://mamss-dev.github.io/MAMSS/reference/print.summary.mamss.md)
+  : Print function for 'summary.mamss' objects
+- [`stats.contrast()`](https://mamss-dev.github.io/MAMSS/reference/stats.contrast.md)
+  : Z or t test statistics of linear contrasts
+- [`stats.ptest()`](https://mamss-dev.github.io/MAMSS/reference/stats.ptest.md)
+  : Z test statistics for the difference in two proportions
+- [`stats.ttest()`](https://mamss-dev.github.io/MAMSS/reference/stats.ttest.md)
+  : T test statistics (common sigma unknown)
+- [`stats.welch()`](https://mamss-dev.github.io/MAMSS/reference/stats.welch.md)
+  : Welch test statistics (unequal variances)
+- [`stats.ztest()`](https://mamss-dev.github.io/MAMSS/reference/stats.ztest.md)
+  : Z test statistics (sigma known)
+- [`summary(`*`<mamss>`*`)`](https://mamss-dev.github.io/MAMSS/reference/summary.mamss.md)
+  : Summary function for 'MAMSS' outputs
 
 # Articles
 
 ### All vignettes
 
-- [ANCOVA \[S\]](web_only/ancova.md):
-- [gamlss distributions](web_only/gamlss.md):
+- [ANCOVA
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/ancova.md):
+- [gamlss
+  distributions](https://mamss-dev.github.io/MAMSS/articles/web_only/gamlss.md):
 - [Two-Arm Multi-Stage: Binary - gsDesign, curtailment and lrstat
-  \[S+E\]](web_only/gsd-binary.md):
+  \[S+E\]](https://mamss-dev.github.io/MAMSS/articles/web_only/gsd-binary.md):
 - [Two-Arm Multi-Stage: Continuous - OptGS and lrstat
-  \[S+E\]](web_only/gsd-continuous.md):
-- [Two-Arm Multi-Stage: Counts - rpact \[S\]](web_only/gsd-count.md):
-- [Ingredients](web_only/ingredients.md):
+  \[S+E\]](https://mamss-dev.github.io/MAMSS/articles/web_only/gsd-continuous.md):
+- [Two-Arm Multi-Stage: Counts - rpact
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/gsd-count.md):
+- [Ingredients](https://mamss-dev.github.io/MAMSS/articles/web_only/ingredients.md):
 - [Multi-Arm Multi-Stage: Binary endpoints
-  \[S\]](web_only/mams-binary.md):
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-binary.md):
 - [Multi-Arm Multi-Stage: Count endpoints
-  \[S\]](web_only/mams-count.md):
-- [Multi-Arm Multi-Stage: Drop-The-Losers \[S\]](web_only/mams-dtl.md):
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-count.md):
+- [Multi-Arm Multi-Stage: Drop-The-Losers
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-dtl.md):
 - [Multi-Arm Multi-Stage: MAMSAP (all pairwise)
-  \[S\]](web_only/mams-mamsap.md):
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-mamsap.md):
 - [Multi-Arm Multi-Stage: Simultaneous MAMS
-  \[S\]](web_only/mams-simultaneous.md):
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/mams-simultaneous.md):
 - [Multi-Arm Single-Stage: shared control (Dunnett)
-  \[S\]](web_only/mass-dunnett.md):
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/mass-dunnett.md):
 - [Multi-Arm Single-Stage: all pairwise (contrasts)
-  \[S\]](web_only/mass-pairwise.md):
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/mass-pairwise.md):
 - [Two-Arm Single-Stage: Non-inferiority, Counts - rpact
-  \[NI\]](web_only/ni-negbin.md):
-- [Parallel and cluster computation](web_only/parallelisation.md):
+  \[NI\]](https://mamss-dev.github.io/MAMSS/articles/web_only/ni-negbin.md):
+- [Parallel and cluster
+  computation](https://mamss-dev.github.io/MAMSS/articles/web_only/parallelisation.md):
 - [Sample size calculation: Two-Arm One-Stage difference in means
-  \[S\]](web_only/ssc-gaussian.md):
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/ssc-gaussian.md):
 - [Sample size calculation: Three-Arm Three-Stage Cox regression
-  \[S\]](web_only/ssc-weibull.md):
+  \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/ssc-weibull.md):

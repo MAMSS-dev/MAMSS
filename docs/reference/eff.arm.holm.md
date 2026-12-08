@@ -53,7 +53,7 @@ thresholds of the remaining arms.
 
 ## See also
 
-[eff.arm.simple](eff.arm.simple.md)
+[eff.arm.simple](https://mamss-dev.github.io/MAMSS/reference/eff.arm.simple.md)
 
 ## Examples
 

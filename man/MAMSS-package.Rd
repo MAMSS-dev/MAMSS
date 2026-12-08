@@ -13,7 +13,7 @@ A flexible Monte Carlo simulation framework for designing, evaluating, and perfo
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://github.com/MAMSS-dev/MAMSS}
+  \item \url{https://mamss-dev.github.io/MAMSS/}
 }
 
 }

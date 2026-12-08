@@ -22,7 +22,7 @@ computing support.
 
 Useful links:
 
-- <https://github.com/MAMSS-dev/MAMSS>
+- <https://mamss-dev.github.io/MAMSS/>
 
 ## Author
 

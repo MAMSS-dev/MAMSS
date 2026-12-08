@@ -13,17 +13,14 @@
 
 ## Citation
 
-Source:
-[`DESCRIPTION`](https://github.com/MAMSS-dev/MAMSS/blob/HEAD/DESCRIPTION)
-
 Couturier D, Puhr R, Mozgunov N, Jaki T (2026). *MAMSS: Simulation of
 Multi-Arm Multi-Stage Trials*. R package version 0.9.5,
-<https://github.com/MAMSS-dev/MAMSS>.
+<https://mamss-dev.github.io/MAMSS/>.
 
     @Manual{,
       title = {MAMSS: Simulation of Multi-Arm Multi-Stage Trials},
       author = {Dominique-Laurent Couturier and Rainer Puhr and Nikita Mozgunov and Thomas Jaki},
       year = {2026},
       note = {R package version 0.9.5},
-      url = {https://github.com/MAMSS-dev/MAMSS},
+      url = {https://mamss-dev.github.io/MAMSS/},
     }

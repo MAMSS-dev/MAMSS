@@ -2,7 +2,8 @@
 
 alloc.fixed allocates the planned number of experimental units
 (participants) to each active group at a given look, as defined in
-argument `n.kj` or `m.kj` of [mamss](mamss.md).
+argument `n.kj` or `m.kj` of
+[mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md).
 
 ## Usage
 

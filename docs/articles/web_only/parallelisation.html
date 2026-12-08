@@ -89,7 +89,6 @@
 <li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../../search.json">
 </form></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://github.com/MAMSS-dev/MAMSS/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
 
@@ -105,7 +104,7 @@
       <img src="../../logo.png" class="logo" alt=""><h1>Parallel and cluster computation</h1>
             
       
-      <small class="dont-index">Source: <a href="https://github.com/MAMSS-dev/MAMSS/blob/HEAD/vignettes/web_only/parallelisation.Rmd" class="external-link"><code>vignettes/web_only/parallelisation.Rmd</code></a></small>
+
       <div class="d-none name"><code>parallelisation.Rmd</code></div>
     </div>
 
@@ -167,7 +166,7 @@ the outputs to be combined are identical, apart from argument
 <p>The first computer runs seeds 1 to 5,000 and saves the output under
 <code>seed1to5000.rdata</code>:</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/MAMSS-dev/MAMSS" class="external-link">MAMSS</a></span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mamss-dev.github.io/MAMSS/">MAMSS</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co">##</span></span>
 <span><span class="co">## run seeds 1 to 5000</span></span>
@@ -321,7 +320,7 @@ to the first seed.</li>
 <span><span class="co">###################################</span></span>
 <span></span>
 <span><span class="co"># load library</span></span>
-<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/MAMSS-dev/MAMSS" class="external-link">MAMSS</a></span><span class="op">)</span></span>
+<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mamss-dev.github.io/MAMSS/">MAMSS</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># arguments passed by the shell script: job id, in/ and out/ folders</span></span>
 <span><span class="va">args</span> <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/commandArgs.html" class="external-link">commandArgs</a></span><span class="op">(</span>trailingOnly <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
@@ -391,7 +390,7 @@ to the first seed.</li>
 results into a single object:</p>
 <div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># load library</span></span>
-<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/MAMSS-dev/MAMSS" class="external-link">MAMSS</a></span><span class="op">)</span></span>
+<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mamss-dev.github.io/MAMSS/">MAMSS</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># define list of 'successful' jobs</span></span>
 <span><span class="va">job.list</span> <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.files.html" class="external-link">dir</a></span><span class="op">(</span><span class="st">"out/"</span><span class="op">)</span><span class="op">[</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/grep.html" class="external-link">grepl</a></span><span class="op">(</span><span class="st">"Rout"</span>, <span class="fu"><a href="https://rdrr.io/r/base/list.files.html" class="external-link">dir</a></span><span class="op">(</span><span class="st">"out/"</span><span class="op">)</span><span class="op">)</span><span class="op">]</span></span>
