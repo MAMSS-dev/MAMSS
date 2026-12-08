@@ -1,0 +1,15 @@
+/* navbar menus: show the whole Tutorials menu (pkgdown caps dropdowns at 280px) */
+.navbar .dropdown-menu {
+    max-height: calc(100vh - 5rem);
+}
+
+/* page titles: honour a line break (\n) in the vignette title */
+.page-header h1 {
+    white-space: pre-line;
+}
+
+/* navbar menus: legend of [S], [NI] and [E] in italic */
+#dropdown-sample-size-calculation + .dropdown-menu > li:first-child > .dropdown-header,
+#dropdown-evaluation-of-designs + .dropdown-menu > li:first-child > .dropdown-header {
+    font-style: italic;
+}

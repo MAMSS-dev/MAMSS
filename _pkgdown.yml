@@ -1,0 +1,68 @@
+url: ~
+figures:
+  dev: grDevices::png
+template:
+  bootstrap: 5
+  includes:
+    in_header: "<style>table { font-size: 0.8em; }</style>"
+navbar:
+ structure:
+   left: [intro, reference, general, ssc, evaluation, news]
+ components:
+   general:
+    text: General
+    menu:
+    - text: MAMSS ingredients
+      href: articles/web_only/ingredients.html
+    - text: gamlss distributions
+      href: articles/web_only/gamlss.html
+    - text: Parallel and cluster computation
+      href: articles/web_only/parallelisation.html
+   ssc:
+    text: Sample size calculation
+    menu:
+    - text: "([S] superiority, [NI] non-inferiority, [E] equivalence)"
+    - text: -------
+    - text: "  Two-arm one-stage difference in means [S]"
+      href: articles/web_only/ssc-gaussian.html
+    - text: "  Three-arm three-stage Cox regression [S]"
+      href: articles/web_only/ssc-weibull.html
+   evaluation:
+    text: Evaluation of designs
+    menu:
+    - text: "([S] superiority, [NI] non-inferiority, [E] equivalence)"
+    - text: -------
+    - text: Multi-Arm Single-Stage (Fixed)
+    - text: "  Shared control"
+    - text: "    Continuous endpoint (Dunnett test) [S]"
+      href: articles/web_only/mass-dunnett.html
+    - text: "    Count endpoint [NI]"
+      href: articles/web_only/ni-negbin.html
+    - text: "  All pairwise comparisons (Contrasts)"
+    - text: "    Continuous endpoint [S]"
+      href: articles/web_only/mass-pairwise.html
+    - text: -------
+    - text: Two-Arm Multi-Stage (Group-Sequential)
+    - text: "  Binary endpoint [S+E]"
+      href: articles/web_only/gsd-binary.html
+    - text: "  Counts endpoint [S]"
+      href: articles/web_only/gsd-count.html
+    - text: "  Continuous endpoint [S+E]"
+      href: articles/web_only/gsd-continuous.html
+    - text: -------
+    - text: Multi-Arm Multi-Stage
+    - text: "  Shared control"
+    - text: "    Binary endpoints [S]"
+      href: articles/web_only/mams-binary.html
+    - text: "    Counts endpoints [S]"
+      href: articles/web_only/mams-count.html
+    - text: "    Continuous endpoints"
+    - text: "      Drop-The-Losers [S]"
+      href: articles/web_only/mams-dtl.html
+    - text: "      Simultaneous stopping rules [S]"
+      href: articles/web_only/mams-simultaneous.html
+    - text: "      Simultaneous stopping rules (ANCOVA) [S]"
+      href: articles/web_only/ancova.html
+    - text: "  All pairwise comparison (Contrasts)"
+    - text: "    MAMSAP [S]"
+      href: articles/web_only/mams-mamsap.html

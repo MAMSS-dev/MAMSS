@@ -1,0 +1,52 @@
+---
+title: "gamlss distributions"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{gamlss distributions}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+The outcome of a **MAMSS** simulation is generated from a distribution of the **gamlss.dist** package, specified as first element of argument `var` of `mamss` via its random generation function (like `rNO` for the normal distribution or `rBI` for the binomial distribution). Each distribution has up to four parameters, `mu`, `sigma`, `nu` and `tau`, each related to a linear predictor via a link function. The coefficients of these linear predictors are given in arguments `coef.mu`, `coef.sigma`, `coef.nu` and `coef.tau` of `mamss`, on the scale of the link function.
+
+The following table lists the distributions recognised by `mamss`, with
+
+* the type of data they correspond to:
+  * binary or binomial: binary outcomes or counts out of a known total (argument `bd` of the binomial distributions),
+  * counts (N): non-negative integers,
+  * proportions (0,1): real values between 0 and 1,
+  * real line (R): real values,
+  * positive real line (R+): positive real values,
+* the default link function of each of their parameters (empty when the distribution does not have that parameter).
+
+For example, the normal distribution `NO` has an identity link for `mu` and a log link for `sigma`, so that `coef.sigma = log(7)` corresponds to a standard deviation of 7 when `sigma.formula = ~1`.
+
+```{r echo=FALSE, message=FALSE, warning=FALSE}
+library(gamlss)
+id.type = data.frame(id   = c(".binom", ".counts", ".real0to1", ".realline", ".realplus"),
+                     name = c("binary or binomial", "counts (N)", "proportions (0,1)",
+                              "real line (R)", "positive real line (R+)"))
+id.dist = NULL
+for(tw in 1:nrow(id.type)){# tw=1
+    distw   = get(id.type$id[tw], envir = asNamespace("gamlss"))
+    id.dist = rbind(id.dist, data.frame(id = distw, type = id.type$name[tw]))
+}# end tw
+id.dist = id.dist[!duplicated(id.dist$id), ]
+id.dist = id.dist[is.element(paste0("r", id.dist$id), ls("package:gamlss.dist")), ]
+link.fun = function(dist, par){
+    linkw = formals(dist)[[paste0(par, ".link")]]
+    if(is.null(linkw)){""}else{linkw}
+}
+id.dist$name = sapply(id.dist$id, function(x){
+    familyw = suppressWarnings(get(x)()$family)
+    familyw[length(familyw)]
+})
+for(pw in c("mu", "sigma", "nu", "tau")){# pw="mu"
+    id.dist[, pw] = sapply(id.dist$id, link.fun, par = pw)
+}# end pw
+rownames(id.dist) = NULL
+knitr::kable(id.dist[, c("id", "name", "type", "mu", "sigma", "nu", "tau")],
+             col.names = c("Distribution", "Name", "Data type", "mu", "sigma", "nu", "tau"))
+```
+
+The help page of each distribution (like `?NO` or `?BI`) describes its parameterisation.
