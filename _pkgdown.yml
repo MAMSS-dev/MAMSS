@@ -1,4 +1,4 @@
-url: ~
+url: https://mamss-dev.github.io/MAMSS/
 figures:
   dev: grDevices::png
 template:

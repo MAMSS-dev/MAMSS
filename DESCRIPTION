@@ -23,7 +23,7 @@ Description: A flexible Monte Carlo simulation framework for designing,
     power, expected sample size, estimation bias, and stopping probabilities
     with built-in parallel and cluster computing support.
 License: GPL-2
-URL: https://github.com/MAMSS-dev/MAMSS
+URL: https://mamss-dev.github.io/MAMSS/
 Encoding: UTF-8
 Depends:
     gamlss, gamlss.dist
