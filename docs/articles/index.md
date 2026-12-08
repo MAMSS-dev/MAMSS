@@ -6,11 +6,11 @@
   \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/ancova.md):
 - [gamlss
   distributions](https://mamss-dev.github.io/MAMSS/articles/web_only/gamlss.md):
-- [Two-Arm Multi-Stage: Binary - gsDesign, curtailment and lrstat
+- [Two-Arm Multi-Stage: Binary endpoints
   \[S+E\]](https://mamss-dev.github.io/MAMSS/articles/web_only/gsd-binary.md):
-- [Two-Arm Multi-Stage: Continuous - OptGS and lrstat
+- [Two-Arm Multi-Stage: Continuous endpoints
   \[S+E\]](https://mamss-dev.github.io/MAMSS/articles/web_only/gsd-continuous.md):
-- [Two-Arm Multi-Stage: Counts - rpact
+- [Two-Arm Multi-Stage: Count endpoint
   \[S\]](https://mamss-dev.github.io/MAMSS/articles/web_only/gsd-count.md):
 - [Ingredients](https://mamss-dev.github.io/MAMSS/articles/web_only/ingredients.md):
 - [Multi-Arm Multi-Stage: Binary endpoints

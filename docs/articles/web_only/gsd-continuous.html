@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Two-Arm Multi-Stage:
-Continuous - OptGS and lrstat [S+E] • MAMSS</title>
+Continuous endpoints [S+E] • MAMSS</title>
 <!-- favicons --><link rel="icon" type="image/png" sizes="96x96" href="../../favicon-96x96.png">
 <link rel="icon" type="”image/svg+xml”" href="../../favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
@@ -18,7 +18,7 @@ Continuous - OptGS and lrstat [S+E] • MAMSS</title>
 <link href="../../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../../deps/headroom-0.11.0/headroom.min.js"></script><script src="../../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../../deps/search-1.0.0/fuse.min.js"></script><script src="../../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../../pkgdown.js"></script><link href="../../extra.css" rel="stylesheet">
 <meta property="og:title" content="Two-Arm Multi-Stage:
-Continuous - OptGS and lrstat [S+E]">
+Continuous endpoints [S+E]">
 <style>table { font-size: 0.8em; }</style>
 </head>
 <body>
@@ -63,15 +63,15 @@ Continuous - OptGS and lrstat [S+E]">
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Single-Stage (Fixed)</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoint (Dunnett test) [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoint [NI]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoints (Dunnett test) [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoints [NI]</a></li>
     <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mass-pairwise.html">    Continuous endpoint [S]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Two-Arm Multi-Stage (Group-Sequential)</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoint [S+E]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoint [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoint [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoints [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoints [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoints [S+E]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Multi-Stage</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
@@ -81,7 +81,7 @@ Continuous - OptGS and lrstat [S+E]">
     <li><a class="dropdown-item" href="../../articles/web_only/mams-dtl.html">      Drop-The-Losers [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-simultaneous.html">      Simultaneous stopping rules [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/ancova.html">      Simultaneous stopping rules (ANCOVA) [S]</a></li>
-    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparison (Contrasts)</h6></li>
+    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-mamsap.html">    MAMSAP [S]</a></li>
   </ul>
 </li>
@@ -104,7 +104,7 @@ Continuous - OptGS and lrstat [S+E]">
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
       <img src="../../logo.png" class="logo" alt=""><h1>Two-Arm Multi-Stage:
-Continuous - OptGS and lrstat [S+E]</h1>
+Continuous endpoints [S+E]</h1>
             
       
 
@@ -181,7 +181,7 @@ approximation of the statistic with a known variance.</li>
 normal statistics with a known variance.</p>
 </div>
 <div class="section level2">
-<h2 id="optgs">2 OptGS<a class="anchor" aria-label="anchor" href="#optgs"></a>
+<h2 id="optgs-r-package">2 OptGS R package<a class="anchor" aria-label="anchor" href="#optgs-r-package"></a>
 </h2>
 <div class="section level3">
 <h3 id="design">2.1 Design<a class="anchor" aria-label="anchor" href="#design"></a>
@@ -608,7 +608,7 @@ underestimate it; over all trials, the mean estimate is 1.12.</p>
 </div>
 </div>
 <div class="section level2">
-<h2 id="lrstat">3 lrstat<a class="anchor" aria-label="anchor" href="#lrstat"></a>
+<h2 id="lrstat-r-package">3 lrstat R package<a class="anchor" aria-label="anchor" href="#lrstat-r-package"></a>
 </h2>
 <div class="section level3">
 <h3 id="design-1">3.1 Design<a class="anchor" aria-label="anchor" href="#design-1"></a>

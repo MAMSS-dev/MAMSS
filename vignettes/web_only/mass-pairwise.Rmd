@@ -10,7 +10,7 @@ vignette: >
 
 ## 1 Context
 
-In some settings, there is no common control group, and all $K(K-1)/2$ pairwise null hypotheses $H_{kl}: \mu_k = \mu_l$ are of interest. 
+In some settings, there is no common control group, and all $K(K-1)/2$ pairwise null hypotheses $H_{kl}: \mu_k = \mu_l$ are of interest. The typicall considered setting is then as follows:
 
 * **outcome**: normal, with a known standard deviation $\sigma_0$ in all arms,
 * **design**: all $K(K-1)/2$ pairs of arms compared in a single analysis, controlling the familywise error rate (FWER), i.e., the probability of rejecting at least one true pairwise null hypothesis,

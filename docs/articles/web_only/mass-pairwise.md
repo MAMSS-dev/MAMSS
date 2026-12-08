@@ -3,7 +3,8 @@
 ## 1 Context
 
 In some settings, there is no common control group, and all $K(K - 1)/2$
-pairwise null hypotheses $H_{kl}:\mu_{k} = \mu_{l}$ are of interest.
+pairwise null hypotheses $H_{kl}:\mu_{k} = \mu_{l}$ are of interest. The
+typicall considered setting is then as follows:
 
 - **outcome**: normal, with a known standard deviation $\sigma_{0}$ in
   all arms,

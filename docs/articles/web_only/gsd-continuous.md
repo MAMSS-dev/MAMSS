@@ -1,4 +1,4 @@
-# Two-Arm Multi-Stage: Continuous - OptGS and lrstat \[S+E\]
+# Two-Arm Multi-Stage: Continuous endpoints \[S+E\]
 
 ## 1 Context
 
@@ -40,7 +40,7 @@ rules:
 The operating characteristics reported by both packages rely on normal
 statistics with a known variance.
 
-## 2 OptGS
+## 2 OptGS R package
 
 ### 2.1 Design
 
@@ -291,7 +291,7 @@ Trials stopping for efficacy at look 1 overestimate the difference (mean
 estimate of 1.75, for a true value of 1), and futility stops
 underestimate it; over all trials, the mean estimate is 1.12.
 
-## 3 lrstat
+## 3 lrstat R package
 
 ### 3.1 Design
 

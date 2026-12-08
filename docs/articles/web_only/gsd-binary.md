@@ -1,4 +1,4 @@
-# Two-Arm Multi-Stage: Binary - gsDesign, curtailment and lrstat \[S+E\]
+# Two-Arm Multi-Stage: Binary endpoints \[S+E\]
 
 ## 1 Context
 
@@ -30,7 +30,7 @@ three published designs, which differ by their decision rule:
   there is no futility stop. The operating characteristics rely on a
   normal approximation of the statistic with a known variance.
 
-## 2 gsDesign
+## 2 gsDesign R package
 
 ### 2.1 Design
 
@@ -196,7 +196,7 @@ We can note that
   larger (0.195 vs 0.165), as the binomial statistic is not yet close to
   normal.
 
-## 3 curtailment
+## 3 curtailment R package
 
 ### 3.1 Design
 
@@ -343,7 +343,7 @@ We can note that
 - **Design assumptions**: `mamss` reproduces the exact operating
   characteristics of the curtailed design within Monte Carlo error.
 
-## 4 lrstat: equivalence
+## 4 equivalence (lrstat R package)
 
 ### 4.1 Design
 
@@ -507,12 +507,9 @@ We can note that
 
 - **Score statistic** (lrstat): the TOST is conservative (type I error
   rates of 0.041 and 0.043) and its power is 0.790.
-- **Wald statistic**: the power (0.804) agrees with lrstat, but the type
-  I error rate at the lower margin is inflated (0.064), as the variance
-  is underestimated when a proportion is close to 0.
-- **Normal approximation**: the normal approximation of lrstat, based on
-  the variance under the assumed probabilities, reflects neither
-  behaviour.
+- **Wald statistic**: its power (0.804) agrees with lrstat, but its type
+  I error rate at the lower margin is inflated (0.064), reflecting a
+  problem of variance estimation when a proportion is close to 0.
 
 ## References
 

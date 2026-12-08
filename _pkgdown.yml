@@ -34,20 +34,20 @@ navbar:
     - text: -------
     - text: Multi-Arm Single-Stage (Fixed)
     - text: "  Shared control"
-    - text: "    Continuous endpoint (Dunnett test) [S]"
+    - text: "    Continuous endpoints (Dunnett test) [S]"
       href: articles/web_only/mass-dunnett.html
-    - text: "    Count endpoint [NI]"
+    - text: "    Count endpoints [NI]"
       href: articles/web_only/ni-negbin.html
     - text: "  All pairwise comparisons (Contrasts)"
     - text: "    Continuous endpoint [S]"
       href: articles/web_only/mass-pairwise.html
     - text: -------
     - text: Two-Arm Multi-Stage (Group-Sequential)
-    - text: "  Binary endpoint [S+E]"
+    - text: "  Binary endpoints [S+E]"
       href: articles/web_only/gsd-binary.html
-    - text: "  Counts endpoint [S]"
+    - text: "  Counts endpoints [S]"
       href: articles/web_only/gsd-count.html
-    - text: "  Continuous endpoint [S+E]"
+    - text: "  Continuous endpoints [S+E]"
       href: articles/web_only/gsd-continuous.html
     - text: -------
     - text: Multi-Arm Multi-Stage
@@ -63,6 +63,6 @@ navbar:
       href: articles/web_only/mams-simultaneous.html
     - text: "      Simultaneous stopping rules (ANCOVA) [S]"
       href: articles/web_only/ancova.html
-    - text: "  All pairwise comparison (Contrasts)"
+    - text: "  All pairwise comparisons (Contrasts)"
     - text: "    MAMSAP [S]"
       href: articles/web_only/mams-mamsap.html

@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Two-Arm Multi-Stage:
-Counts - rpact [S] • MAMSS</title>
+Count endpoint [S] • MAMSS</title>
 <!-- favicons --><link rel="icon" type="image/png" sizes="96x96" href="../../favicon-96x96.png">
 <link rel="icon" type="”image/svg+xml”" href="../../favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
@@ -18,7 +18,7 @@ Counts - rpact [S] • MAMSS</title>
 <link href="../../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../../deps/headroom-0.11.0/headroom.min.js"></script><script src="../../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../../deps/search-1.0.0/fuse.min.js"></script><script src="../../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../../pkgdown.js"></script><link href="../../extra.css" rel="stylesheet">
 <meta property="og:title" content="Two-Arm Multi-Stage:
-Counts - rpact [S]">
+Count endpoint [S]">
 <style>table { font-size: 0.8em; }</style>
 </head>
 <body>
@@ -63,15 +63,15 @@ Counts - rpact [S]">
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Single-Stage (Fixed)</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoint (Dunnett test) [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoint [NI]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoints (Dunnett test) [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoints [NI]</a></li>
     <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mass-pairwise.html">    Continuous endpoint [S]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Two-Arm Multi-Stage (Group-Sequential)</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoint [S+E]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoint [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoint [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoints [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoints [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoints [S+E]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Multi-Stage</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
@@ -81,7 +81,7 @@ Counts - rpact [S]">
     <li><a class="dropdown-item" href="../../articles/web_only/mams-dtl.html">      Drop-The-Losers [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-simultaneous.html">      Simultaneous stopping rules [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/ancova.html">      Simultaneous stopping rules (ANCOVA) [S]</a></li>
-    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparison (Contrasts)</h6></li>
+    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-mamsap.html">    MAMSAP [S]</a></li>
   </ul>
 </li>
@@ -104,7 +104,7 @@ Counts - rpact [S]">
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
       <img src="../../logo.png" class="logo" alt=""><h1>Two-Arm Multi-Stage:
-Counts - rpact [S]</h1>
+Count endpoint [S]</h1>
             
       
 
@@ -511,13 +511,13 @@ the power (0.805) and the stopping probabilities at looks 2 and 3, and
 for futility, agree with rpact.</li>
 <li>
 <strong>First look</strong> (79 participants per arm): the
-probability of stopping for efficacy is larger than reported by rpact,
-under
+probability of stopping for efficacy is slighly larger than reported by
+rpact, under
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
 (0.076 against 0.069) and under
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>
-(0.0010 against 0.0004), the normal approximation being less accurate at
-the first look.</li>
+(0.0010 against 0.0004), possibly due to the normal approximation being
+less accurate at the first look.</li>
 <li>
 <strong>Type I error rate</strong>: without futility stops, it is
 0.028, above
@@ -553,7 +553,7 @@ not report.</li>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="va">sim.est</span>, which <span class="op">=</span> <span class="fl">6</span>, ask <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span></code></pre></div>
 <p><img src="figures/gsd-count-estimates.png" class="r-plt" alt="" width="100%"></p>
 <p>Trials stopping for efficacy at look 1 overestimate the effect of T
-(mean log rate ratio of -0.82, for a true value of -0.41); over all
+(mean log rate ratio of -0.82, for a true value of -0.41). Over all
 trials, the mean estimate (-0.42) is close to the true value.</p>
 </div>
 </div>
