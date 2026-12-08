@@ -1,0 +1,22 @@
+pandoc: 3.1.2
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  web_only/ancova: web_only/ancova.html
+  web_only/gamlss: web_only/gamlss.html
+  web_only/gsd-binary: web_only/gsd-binary.html
+  web_only/gsd-continuous: web_only/gsd-continuous.html
+  web_only/gsd-count: web_only/gsd-count.html
+  web_only/ingredients: web_only/ingredients.html
+  web_only/mams-binary: web_only/mams-binary.html
+  web_only/mams-count: web_only/mams-count.html
+  web_only/mams-dtl: web_only/mams-dtl.html
+  web_only/mams-mamsap: web_only/mams-mamsap.html
+  web_only/mams-simultaneous: web_only/mams-simultaneous.html
+  web_only/mass-dunnett: web_only/mass-dunnett.html
+  web_only/mass-pairwise: web_only/mass-pairwise.html
+  web_only/ni-negbin: web_only/ni-negbin.html
+  web_only/parallelisation: web_only/parallelisation.html
+  web_only/ssc-gaussian: web_only/ssc-gaussian.html
+  web_only/ssc-weibull: web_only/ssc-weibull.html
+last_built: 2026-12-08T02:55Z
