@@ -8,7 +8,14 @@
 \description{
 \if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
 
-Evaluates the operating characteristics of Multi-Arm Multi-Stage (MAMS) clinical trial designs via Monte Carlo simulation in which trial responses are generated from Generalised Additive Models for Location, Scale and Shape using 'gamlss' (Rigby and Stasinopoulos (2005) \doi{10.1111/j.1467-9876.2005.00510.x}), allowing design performance to be assessed under different conditional distributions, unequal variances or shape parameters, or unknown variance. User-definable test statistics and arm- and trial-level stopping rules support superiority, non-inferiority, and equivalence designs, estimating family-wise error rate, power, expected sample size, estimation bias, and stopping probabilities.
+A flexible Monte Carlo simulation framework for designing, evaluating, and performing sensitivity analyses and sample size calculations for clinical trials across single-stage (fixed), group-sequential, and Multi-Arm Multi-Stage (MAMS) designs with a shared control, all pairwise comparisons or any contrast of interest. Trial responses are generated from Generalised Additive Models for Location, Scale and Shape via 'gamlss' (Rigby and Stasinopoulos, 2005, \doi{10.1111/j.1467-9876.2005.00510.x}), supporting continuous, binary, count, and time-to-event endpoints as well as covariate adjustment, unequal variances or shape parameters, unknown variance, and misspecified conditional distributions. Modular, user-definable test statistics and arm- or trial-level stopping rules support superiority, non-inferiority, and equivalence hypotheses, enabling users to reproduce and stress-test existing designs and estimate family-wise error rate, power, expected sample size, estimation bias, and stopping probabilities with built-in parallel and cluster computing support.
+}
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://github.com/MAMSS-dev/MAMSS}
+}
+
 }
 \author{
 \strong{Maintainer}: Dominique-Laurent Couturier \email{dominique.couturier@mrc-bsu.cam.ac.uk} (\href{https://orcid.org/0000-0001-5774-5036}{ORCID})
