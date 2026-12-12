@@ -23,8 +23,7 @@ target parameter.
 
 ## Details
 
-Note that an alternative is to use
-[eff.arm.simple](https://mamss-dev.github.io/MAMSS/reference/eff.arm.simple.md)
+Note that an alternative is to use [eff.arm.simple](eff.arm.simple.md)
 with NA limits at the looks without stopping.
 
 ## Examples

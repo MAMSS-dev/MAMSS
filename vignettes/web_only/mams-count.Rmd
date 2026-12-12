@@ -53,6 +53,8 @@ des$maxN
 # [1] 672
 ```
 
+*Output obtained with multiarm 0.13.5; the design values used below are hard-coded, so that the results do not depend on later versions of multiarm.*
+
 The design has $n = 56$ participants per arm and stage (at most 672 participants), efficacy limits $e = (2.662, 2.662, 2.662)$ and futility limits $f = (-2.662, -2.662, 2.662)$, so that every arm ends with a decision.
 
 ## 3 Simulation

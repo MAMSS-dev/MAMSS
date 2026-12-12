@@ -51,7 +51,7 @@ target parameter, if efficacy is declared.
 
 ## See also
 
-[fut.arm.simple](https://mamss-dev.github.io/MAMSS/reference/fut.arm.simple.md)
+[fut.arm.simple](fut.arm.simple.md)
 
 ## Examples
 

@@ -61,6 +61,8 @@ fit.mams
 # Expected sample size:                              101.869
 ```
 
+*Output obtained with MAMS 3.0.3; the design values used below are hard-coded, so that the results do not depend on later versions of MAMS.*
+
 The design has upper bounds $u = (3.613, 2.555, 2.086)$, lower bounds $l = (0, 0, 2.086)$ and 12 participants per arm and stage (at most 144 in total). With `stats.ztest` (`sigma = 7`), `mamss` reproduces `summary(fit.mams)` (power 0.805 vs 0.807, E(N) 101.7 vs 101.9).
 
 

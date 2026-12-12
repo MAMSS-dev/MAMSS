@@ -1,7 +1,7 @@
 # Print function for MAMSS outputs
 
 Print method function for objects of class 'mamss' (i.e., output of the
-function [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md)).
+function [mamss](mamss.md)).
 
 ## Usage
 
@@ -26,8 +26,8 @@ Prints information for objects of class 'mamss'.
 
 ## See also
 
-[`mamss()`](https://mamss-dev.github.io/MAMSS/reference/mamss.md), the
-function generating S3 objects of class 'mamss'.
+[`mamss()`](mamss.md), the function generating S3 objects of class
+'mamss'.
 
 ## Examples
 

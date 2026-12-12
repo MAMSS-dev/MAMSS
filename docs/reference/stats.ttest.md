@@ -16,8 +16,7 @@ stats.ttest(data, outcome, group, type = "superiority", margin = 0, look = 1)
 - data:
 
   the 'MAMSS' ingredient '`data`', a data frame containing the variables
-  described in arguments '`model`' and '`var`' of
-  [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md).
+  described in arguments '`model`' and '`var`' of [mamss](mamss.md).
 
 - outcome:
 
@@ -62,14 +61,12 @@ equals \\\hat\theta/se\\ when `type = "superiority"`,
 `type = "equivalence"` (two one-sided tests of \\H_0: \|\theta\| \ge
 m\\). All versions are oriented so that large values support the
 alternative, i.e., they are used with `alternative = "greater"` in
-[mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md).
+[mamss](mamss.md).
 
 ## See also
 
-[stats.ztest](https://mamss-dev.github.io/MAMSS/reference/stats.ztest.md)
-for known variance and
-[stats.welch](https://mamss-dev.github.io/MAMSS/reference/stats.welch.md)
-for unequal variances.
+[stats.ztest](stats.ztest.md) for known variance and
+[stats.welch](stats.welch.md) for unequal variances.
 
 ## Examples
 

@@ -60,6 +60,8 @@ fit.mams$n
 # [1] 68
 ```
 
+*Output obtained with MAMS 3.0.3; the design values used below are hard-coded, so that the results do not depend on later versions of MAMS.*
+
 Both give $c = 2.062$ and $n = 68$ participants per arm (272 in total).
 
 ## 3 Simulation

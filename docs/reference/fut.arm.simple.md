@@ -51,9 +51,7 @@ target parameter, if futility is declared.
 
 ## See also
 
-[eff.arm.simple](https://mamss-dev.github.io/MAMSS/reference/eff.arm.simple.md)
-and
-[fut.arm.dtl](https://mamss-dev.github.io/MAMSS/reference/fut.arm.dtl.md)
+[eff.arm.simple](eff.arm.simple.md) and [fut.arm.dtl](fut.arm.dtl.md)
 
 ## Examples
 

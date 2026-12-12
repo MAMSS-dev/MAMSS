@@ -32,11 +32,9 @@ trials without control in which all pairwise comparisons are of interest
 
 In **MAMSS**, the targets are the pairwise differences defined by a
 contrast matrix in argument `which` (check the [all pairwise
-single-stage
-tutorial](https://mamss-dev.github.io/MAMSS/articles/web_only/mass-pairwise.md)),
-and the argument `target.group` defines the arm whose recruitment stops
-when a target is stopped. The rest of the design is specified by
-user-defined functions.
+single-stage tutorial](mass-pairwise.md)), and the argument
+`target.group` defines the arm whose recruitment stops when a target is
+stopped. The rest of the design is specified by user-defined functions.
 
 ## 2 Design
 

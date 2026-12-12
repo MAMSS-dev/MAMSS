@@ -19,7 +19,7 @@
 <meta property="og:title" content="Simulation of Multi-Arm Multi-Stage Trials">
 <meta name="description" content="A flexible Monte Carlo simulation framework for designing, evaluating, and performing sensitivity analyses and sample size calculations for clinical trials across single-stage (fixed), group-sequential, and Multi-Arm Multi-Stage (MAMS) designs with a shared control, all pairwise comparisons or any contrast of interest. Trial responses are generated from Generalised Additive Models for Location, Scale and Shape via gamlss (Rigby and Stasinopoulos, 2005, &lt;doi:10.1111/j.1467-9876.2005.00510.x&gt;), supporting continuous, binary, count, and time-to-event endpoints as well as covariate adjustment, unequal variances or shape parameters, unknown variance, and misspecified conditional distributions. Modular, user-definable test statistics and arm- or trial-level stopping rules support superiority, non-inferiority, and equivalence hypotheses, enabling users to reproduce and stress-test existing designs and estimate family-wise error rate, power, expected sample size, estimation bias, and stopping probabilities with built-in parallel and cluster computing support.">
 <meta property="og:description" content="A flexible Monte Carlo simulation framework for designing, evaluating, and performing sensitivity analyses and sample size calculations for clinical trials across single-stage (fixed), group-sequential, and Multi-Arm Multi-Stage (MAMS) designs with a shared control, all pairwise comparisons or any contrast of interest. Trial responses are generated from Generalised Additive Models for Location, Scale and Shape via gamlss (Rigby and Stasinopoulos, 2005, &lt;doi:10.1111/j.1467-9876.2005.00510.x&gt;), supporting continuous, binary, count, and time-to-event endpoints as well as covariate adjustment, unequal variances or shape parameters, unknown variance, and misspecified conditional distributions. Modular, user-definable test statistics and arm- or trial-level stopping rules support superiority, non-inferiority, and equivalence hypotheses, enabling users to reproduce and stress-test existing designs and estimate family-wise error rate, power, expected sample size, estimation bias, and stopping probabilities with built-in parallel and cluster computing support.">
-<meta property="og:image" content="https://mamss-dev.github.io/MAMSS/logo.png">
+<meta property="og:image" content="/logo.png">
 <style>table { font-size: 0.8em; }</style>
 </head>
 <body>
@@ -64,15 +64,15 @@
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Single-Stage (Fixed)</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
-    <li><a class="dropdown-item" href="articles/web_only/mass-dunnett.html">    Continuous endpoints (Dunnett test) [S]</a></li>
-    <li><a class="dropdown-item" href="articles/web_only/ni-negbin.html">    Count endpoints [NI]</a></li>
+    <li><a class="dropdown-item" href="articles/web_only/mass-dunnett.html">    Continuous endpoint (Dunnett test) [S]</a></li>
+    <li><a class="dropdown-item" href="articles/web_only/ni-negbin.html">    Count endpoint [NI]</a></li>
     <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="articles/web_only/mass-pairwise.html">    Continuous endpoint [S]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Two-Arm Multi-Stage (Group-Sequential)</h6></li>
-    <li><a class="dropdown-item" href="articles/web_only/gsd-binary.html">  Binary endpoints [S+E]</a></li>
-    <li><a class="dropdown-item" href="articles/web_only/gsd-count.html">  Counts endpoints [S]</a></li>
-    <li><a class="dropdown-item" href="articles/web_only/gsd-continuous.html">  Continuous endpoints [S+E]</a></li>
+    <li><a class="dropdown-item" href="articles/web_only/gsd-binary.html">  Binary endpoint [S+E]</a></li>
+    <li><a class="dropdown-item" href="articles/web_only/gsd-count.html">  Counts endpoint [S]</a></li>
+    <li><a class="dropdown-item" href="articles/web_only/gsd-continuous.html">  Continuous endpoint [S+E]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Multi-Stage</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
@@ -82,7 +82,7 @@
     <li><a class="dropdown-item" href="articles/web_only/mams-dtl.html">      Drop-The-Losers [S]</a></li>
     <li><a class="dropdown-item" href="articles/web_only/mams-simultaneous.html">      Simultaneous stopping rules [S]</a></li>
     <li><a class="dropdown-item" href="articles/web_only/ancova.html">      Simultaneous stopping rules (ANCOVA) [S]</a></li>
-    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
+    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparison (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="articles/web_only/mams-mamsap.html">    MAMSAP [S]</a></li>
   </ul>
 </li>
@@ -92,6 +92,7 @@
 <li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="search.json">
 </form></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/MAMSS-dev/MAMSS/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
 
@@ -107,13 +108,13 @@
 <div class="section level2">
 <h2 id="package-description">Package description<a class="anchor" aria-label="anchor" href="#package-description"></a>
 </h2>
-<p><strong>MAMSS</strong> (<em>Multi-Arm Multi-Stage Trial Simulator</em>) is a flexible Monte Carlo simulation framework for designing, evaluating, and performing sensitivity analyses and sample size calculations for clinical trials across single-stage (fixed), group-sequential, and Multi-Arm Multi-Stage (MAMS) designs with a shared control, all pairwise comparisons or any contrast of interest.</p>
+<p><strong>MAMSS</strong> (<em>Multi-Arm Multi-Stage Trial Simulator</em>) is a flexible, modular Monte Carlo simulation framework for designing, evaluating, and stress-testing clinical trials. While built to handle complex Multi-Arm Multi-Stage (MAMS) adaptive designs, its general architecture spans the full spectrum of clinical trial settings—from single-stage (fixed) two-arm studies and two-arm group-sequential designs to multi-arm fixed and adaptive trials with either a shared control or all pairwise comparisons.</p>
 <p>MAMSS can be used in two main ways:</p>
 <ol style="list-style-type: decimal">
 <li>
-<strong>Design evaluation and sensitivity analysis:</strong> Estimate operating characteristics (such as family-wise error rate (FWER), power, expected sample size, estimation bias, and stage-wise stopping probabilities) for any (frequentist) design, whether self-defined or obtained from specialist R packages or publications, thus allowing users to verify published designs and test their robustness when standard assumptions are violated (e.g., unknown or unequal variances, overdispersion, non-normality, or covariate effects).</li>
+<strong>Design evaluation and sensitivity analysis:</strong> Estimate operating characteristics—including family-wise error rate (FWER), power, expected sample size, estimation bias, and stage-wise stopping probabilities—for both custom adaptive designs and analytical designs generated by specialist R packages, allowing you to verify published designs and test their robustness when standard assumptions are violated (e.g., unknown or unequal variances, overdispersion, non-normality, or covariate effects).</li>
 <li>
-<strong>Simulation-based sample size calculation:</strong> Determine required sample sizes in standard or complex Multi-Arm Multi-Stage settings where analytical formulas are unavailable, approximate, or rely on assumptions users wish to relax.</li>
+<strong>Simulation-based sample size calculation:</strong> Determine required sample sizes in standard or complex multi-arm, multi-stage settings where analytical formulas are unavailable, approximate, or rely on assumptions you wish to relax.</li>
 </ol>
 </div>
 <div class="section level2">
@@ -121,7 +122,7 @@
 </h2>
 <ul>
 <li>
-<strong>Broad design &amp; hypothesis coverage:</strong> Supports single-stage (fixed), two-arm group-sequential, and multi-arm multi-stage trials with a shared control, all pairwise comparisons or any comparison defined by contrasts, testing superiority, non-inferiority, and equivalence hypotheses.</li>
+<strong>Broad design &amp; hypothesis coverage:</strong> Supports single-stage (fixed), two-arm group-sequential, and multi-arm multi-stage trials with shared-control or all-pairwise (contrast) comparisons, testing superiority, non-inferiority, and equivalence hypotheses.</li>
 <li>
 <strong>Flexible endpoint generation via <code>gamlss</code>:</strong> Simulates responses from Generalised Additive Models for Location, Scale and Shape (<code>gamlss</code> / <code>gamlss.dist</code>), covering continuous, binary, count (e.g., Poisson, negative binomial), and time-to-event (e.g., Weibull / Cox regression) outcomes, with support for covariate adjustment (e.g., ANCOVA), heteroscedasticity, and alternative shape parameters.</li>
 <li>
@@ -135,7 +136,7 @@
 <div class="section level2">
 <h2 id="vignettes-and-example-designs">Vignettes and example designs<a class="anchor" aria-label="anchor" href="#vignettes-and-example-designs"></a>
 </h2>
-<p>Explore the documentation by topic (the tags <code>[S]</code>, <code>[NI]</code> and <code>[E]</code> respectively denote <em>Superiority</em>, <em>Non-Inferiority</em> and <em>Equivalence</em>):</p>
+<p>Explore the documentation by topic—tags denote <strong>Superiority <code>[S]</code></strong>, <strong>Non-Inferiority <code>[NI]</code></strong>, and <strong>Equivalence <code>[E]</code></strong>:</p>
 <table class="table">
 <colgroup>
 <col width="25%">
@@ -304,7 +305,14 @@
 <span><span class="fu">pak</span><span class="fu">::</span><span class="fu"><a href="https://pak.r-lib.org/reference/pak.html" class="external-link">pak</a></span><span class="op">(</span><span class="st">"MAMSS-dev/MAMSS"</span><span class="op">)</span></span></code></pre></div>
 </div>
 </div>
-  </main><aside class="col-md-3"><div class="license">
+  </main><aside class="col-md-3"><div class="links">
+<h2 data-toc-skip>Links</h2>
+<ul class="list-unstyled">
+<li><a href="https://github.com/MAMSS-dev/MAMSS/" class="external-link">Browse source code</a></li>
+</ul>
+</div>
+
+<div class="license">
 <h2 data-toc-skip>License</h2>
 <ul class="list-unstyled">
 <li><a href="https://www.r-project.org/Licenses/GPL-2" class="external-link">GPL-2</a></li>

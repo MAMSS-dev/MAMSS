@@ -4,8 +4,7 @@ Computes, for each intervention arm, the Z test statistic comparing its
 mean to the mean of the reference (control) arm, assuming a known common
 standard deviation `sigma`. Superiority, non-inferiority and equivalence
 versions are available via argument `type` (see
-[stats.ttest](https://mamss-dev.github.io/MAMSS/reference/stats.ttest.md)
-for details).
+[stats.ttest](stats.ttest.md) for details).
 
 ## Usage
 
@@ -26,8 +25,7 @@ stats.ztest(
 - data:
 
   the 'MAMSS' ingredient '`data`', a data frame containing the variables
-  described in arguments '`model`' and '`var`' of
-  [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md).
+  described in arguments '`model`' and '`var`' of [mamss](mamss.md).
 
 - sigma:
 
@@ -69,10 +67,8 @@ arm (in the order of the levels of the grouping variable).
 
 ## See also
 
-[stats.ttest](https://mamss-dev.github.io/MAMSS/reference/stats.ttest.md)
-and
-[stats.welch](https://mamss-dev.github.io/MAMSS/reference/stats.welch.md)
-for unknown variance(s).
+[stats.ttest](stats.ttest.md) and [stats.welch](stats.welch.md) for
+unknown variance(s).
 
 ## Examples
 

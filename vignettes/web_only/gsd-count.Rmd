@@ -59,6 +59,8 @@ round(c(power = sum(nb.H1$rejectPerStage), alpha = sum(nb.H0$rejectPerStage)), 4
 # 0.8000 0.0218 
 ```
 
+*Output obtained with rpact 5.0.0; the design values used below are hard-coded, so that the results do not depend on later versions of rpact.*
+
 rpact gives 79, 138 and 197 participants per arm at the three looks (394 in total, sample sizes being rounded), with efficacy limits $e = (3.357, 2.445, 2.001)$ and futility limits $f = (0.152, 1.267)$.
 
 

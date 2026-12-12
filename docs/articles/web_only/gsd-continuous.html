@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Two-Arm Multi-Stage:
-Continuous endpoints [S+E] • MAMSS</title>
+Continuous - OptGS and lrstat [S+E] • MAMSS</title>
 <!-- favicons --><link rel="icon" type="image/png" sizes="96x96" href="../../favicon-96x96.png">
 <link rel="icon" type="”image/svg+xml”" href="../../favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
@@ -18,7 +18,7 @@ Continuous endpoints [S+E] • MAMSS</title>
 <link href="../../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../../deps/headroom-0.11.0/headroom.min.js"></script><script src="../../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../../deps/search-1.0.0/fuse.min.js"></script><script src="../../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../../pkgdown.js"></script><link href="../../extra.css" rel="stylesheet">
 <meta property="og:title" content="Two-Arm Multi-Stage:
-Continuous endpoints [S+E]">
+Continuous - OptGS and lrstat [S+E]">
 <style>table { font-size: 0.8em; }</style>
 </head>
 <body>
@@ -29,7 +29,7 @@ Continuous endpoints [S+E]">
 
     <a class="navbar-brand me-2" href="../../index.html">MAMSS</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.9.5</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.9.3</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -63,15 +63,15 @@ Continuous endpoints [S+E]">
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Single-Stage (Fixed)</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoints (Dunnett test) [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoints [NI]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoint (Dunnett test) [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoint [NI]</a></li>
     <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mass-pairwise.html">    Continuous endpoint [S]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Two-Arm Multi-Stage (Group-Sequential)</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoints [S+E]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoints [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoints [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoint [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoint [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoint [S+E]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Multi-Stage</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
@@ -81,7 +81,7 @@ Continuous endpoints [S+E]">
     <li><a class="dropdown-item" href="../../articles/web_only/mams-dtl.html">      Drop-The-Losers [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-simultaneous.html">      Simultaneous stopping rules [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/ancova.html">      Simultaneous stopping rules (ANCOVA) [S]</a></li>
-    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
+    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparison (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-mamsap.html">    MAMSAP [S]</a></li>
   </ul>
 </li>
@@ -104,7 +104,7 @@ Continuous endpoints [S+E]">
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
       <img src="../../logo.png" class="logo" alt=""><h1>Two-Arm Multi-Stage:
-Continuous endpoints [S+E]</h1>
+Continuous - OptGS and lrstat [S+E]</h1>
             
       
 
@@ -181,7 +181,7 @@ approximation of the statistic with a known variance.</li>
 normal statistics with a known variance.</p>
 </div>
 <div class="section level2">
-<h2 id="optgs-r-package">2 OptGS R package<a class="anchor" aria-label="anchor" href="#optgs-r-package"></a>
+<h2 id="optgs">2 OptGS<a class="anchor" aria-label="anchor" href="#optgs"></a>
 </h2>
 <div class="section level3">
 <h3 id="design">2.1 Design<a class="anchor" aria-label="anchor" href="#design"></a>
@@ -363,7 +363,7 @@ and under
 (<code>H0 = TRUE</code>, setting the difference T-C to 0).</li>
 </ul>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mamss-dev.github.io/MAMSS/">MAMSS</a></span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va">MAMSS</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># settings</span></span>
 <span><span class="va">des_case</span> <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>known <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>z <span class="op">=</span> <span class="va">des.known</span><span class="op">)</span>, unknown <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>z <span class="op">=</span> <span class="va">des.z</span>, t <span class="op">=</span> <span class="va">des.t</span><span class="op">)</span><span class="op">)</span> <span class="co"># design per case and test</span></span>
@@ -608,7 +608,7 @@ underestimate it; over all trials, the mean estimate is 1.12.</p>
 </div>
 </div>
 <div class="section level2">
-<h2 id="lrstat-r-package">3 lrstat R package<a class="anchor" aria-label="anchor" href="#lrstat-r-package"></a>
+<h2 id="lrstat">3 lrstat<a class="anchor" aria-label="anchor" href="#lrstat"></a>
 </h2>
 <div class="section level3">
 <h3 id="design-1">3.1 Design<a class="anchor" aria-label="anchor" href="#design-1"></a>
@@ -780,7 +780,7 @@ outcome when <code>log.scale = TRUE</code>,</li>
 given case, hypothesis, design and test.</li>
 </ul>
 <div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mamss-dev.github.io/MAMSS/">MAMSS</a></span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va">MAMSS</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># settings</span></span>
 <span><span class="va">des_case</span>    <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>diff <span class="op">=</span> <span class="va">des.md</span>, ratio <span class="op">=</span> <span class="va">des.mr</span><span class="op">)</span> <span class="co"># design per case</span></span>

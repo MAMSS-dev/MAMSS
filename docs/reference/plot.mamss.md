@@ -27,7 +27,7 @@ plot(
 - x:
 
   An object of class 'mamss' (i.e., output of the function
-  [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md)).
+  [mamss](mamss.md)).
 
 - which:
 
@@ -41,12 +41,10 @@ plot(
   estimate of each Monte Carlo trial at the look the corresponding arm
   was stopped, as a function of the number of recruited participants).
   Observed participants are the recruited participants who did not drop
-  out (see argument `dropout` of
-  [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md));
-  without dropout, plots 3 and 5 are identical to plots 2 and 4. Plot 6
-  requires `extended` \> 1 in
-  [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md) (it is
-  skipped with a message otherwise). Default `which = 1:6`.
+  out (see argument `dropout` of [mamss](mamss.md)); without dropout,
+  plots 3 and 5 are identical to plots 2 and 4. Plot 6 requires
+  `extended` \> 1 in [mamss](mamss.md) (it is skipped with a message
+  otherwise). Default `which = 1:6`.
 
 - ask:
 
@@ -133,21 +131,20 @@ Generates graphical displays of results for objects of class 'mamss'.
 The estimates displayed in plot 6 are obtained by fitting, with
 [gamlss](https://rdrr.io/pkg/gamlss/man/gamlss.html), the model used to
 generate the data to the observed participants at the look each target
-parameter was stopped (see argument `extended` of
-[mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md)). The
-decisions are based on the test statistics returned by `stats`, not on
-these estimates. To reduce overlap, points are jittered by uniform noise
-spanning 2% of the y-axis (plots 4 and 5) or of the width of each target
-parameter's block (plot 6). Plot 6 shows the target parameters side by
-side in a single panel; horizontal bars show, per sample size, the mean
-of the estimates of the trials stopped for efficacy and for futility
-(values on their right), and the true values of the target parameters
-are marked on the right axis.
+parameter was stopped (see argument `extended` of [mamss](mamss.md)).
+The decisions are based on the test statistics returned by `stats`, not
+on these estimates. To reduce overlap, points are jittered by uniform
+noise spanning 2% of the y-axis (plots 4 and 5) or of the width of each
+target parameter's block (plot 6). Plot 6 shows the target parameters
+side by side in a single panel; horizontal bars show, per sample size,
+the mean of the estimates of the trials stopped for efficacy and for
+futility (values on their right), and the true values of the target
+parameters are marked on the right axis.
 
 ## See also
 
-[`mamss()`](https://mamss-dev.github.io/MAMSS/reference/mamss.md), the
-function generating S3 objects of class 'mamss'.
+[`mamss()`](mamss.md), the function generating S3 objects of class
+'mamss'.
 
 ## Examples
 

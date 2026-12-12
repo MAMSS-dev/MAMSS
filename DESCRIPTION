@@ -1,6 +1,6 @@
 Package: MAMSS
 Title: Simulation of Multi-Arm Multi-Stage Trials
-Version: 0.9.5
+Version: 0.9.6
 Authors@R: c(
   person("Dominique-Laurent", "Couturier", role = c("aut", "cre"), email = "dominique.couturier@mrc-bsu.cam.ac.uk", comment = c(ORCID = "0000-0001-5774-5036")),
   person("Rainer", "Puhr", role = "aut"),

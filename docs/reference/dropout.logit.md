@@ -48,8 +48,7 @@ participants concerned.
 
 ## See also
 
-[mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md), argument
-`dropout`.
+[mamss](mamss.md), argument `dropout`.
 
 ## Examples
 

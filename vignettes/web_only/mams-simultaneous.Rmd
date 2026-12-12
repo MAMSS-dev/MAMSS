@@ -54,6 +54,8 @@ fit.sim
 # Expected sample size:                              308.216
 ```
 
+*Output obtained with MAMS 3.0.3; the design values used below are hard-coded, so that the results do not depend on later versions of MAMS.*
+
 The design has $u = (2.706, 2.392, 2.344)$, $l = (0, 1.435, 2.344)$ and 39 participants per arm and stage (at most 585 in total).
 
 ## 3 Simulation

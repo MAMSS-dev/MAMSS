@@ -1,8 +1,7 @@
 # Print function for 'summary.mamss' objects
 
 Print method function for objects of class 'summary.mamss' (i.e., output
-of the function
-[summary.mamss](https://mamss-dev.github.io/MAMSS/reference/summary.mamss.md)).
+of the function [summary.mamss](summary.mamss.md)).
 
 ## Usage
 
@@ -27,7 +26,7 @@ Prints the summary and returns `x` invisibly.
 
 ## See also
 
-[`summary.mamss()`](https://mamss-dev.github.io/MAMSS/reference/summary.mamss.md).
+[`summary.mamss()`](summary.mamss.md).
 
 ## Examples
 

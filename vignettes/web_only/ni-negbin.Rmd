@@ -48,6 +48,8 @@ id.ni
 # 2  B      2 0.6   1.20  520
 ```
 
+*Output obtained with rpact 5.0.0; the design values used below are hard-coded, so that the results do not depend on later versions of rpact.*
+
 rpact gives $n = 1126$ participants per arm in setting A (2252 in total) and $n = 520$ in setting B (1040 in total).
 
 

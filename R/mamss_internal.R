@@ -137,8 +137,16 @@ mamss.observed = function(new,dropout,dropout.control,outcome,group,look,levels)
     !out
     }
 # gamlss estimates of the mu parameters (NA if the fit fails or does not converge)
-mamss.fit = function(data,model_part,family){
-    args = c(list(formula=model_part[["mu.formula"]]),model_part[names(model_part)!="mu.formula"],
+mamss.fit = function(data,model_part,family,var.control=NULL){
+    formula = model_part[["mu.formula"]]
+    # binomial-type families (BI, BB, ZIBB, ZABI, ...): gamlss needs cbind(y, bd - y)
+    r.fun = get(paste0("r",family))
+    if(is.element("bd",names(formals(r.fun)))){
+        bd = var.control[[deparse(formula[[2]])]][["bd"]]
+        if(is.null(bd)){bd = eval(formals(r.fun)$bd)}
+        formula[[2]] = call("cbind",formula[[2]],call("-",bd,formula[[2]]))
+    }
+    args = c(list(formula=formula),model_part[names(model_part)!="mu.formula"],
              list(family=family,data=data,control=gamlss::gamlss.control(trace=FALSE)))
     fit  = tryCatch(suppressWarnings(do.call(gamlss::gamlss,args)),error=function(e){NULL})
     if(is.null(fit) || !isTRUE(fit$converged)){return(NULL)}
@@ -343,7 +351,7 @@ mamss.trial = function(int,data,model_part,coef_part,
         if(extended>=2){
             sw = which(id.target$look==lw)
             if(length(sw)>0){
-                fit = mamss.fit(dataw,model_part,family)
+                fit = mamss.fit(dataw,model_part,family,var.control)
                 if(!is.null(fit)){id.target$estimate[sw] = sapply(id.target$id[sw],function(x){
                     cw = setNames(contrast[x,],colnames(contrast))
                     cw = cw[cw!=0]

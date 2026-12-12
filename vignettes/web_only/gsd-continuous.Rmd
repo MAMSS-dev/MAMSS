@@ -53,6 +53,8 @@ des.known$ess
 # [1]  92.93856 104.94725 122.11072
 ```
 
+*Output obtained with OptGS 1.2; the design values used below are hard-coded, so that the results do not depend on later versions of OptGS.*
+
 The design has 50 participants per arm and look (at most 200 per arm), futility limits (-0.27, 0.65, 1.29, 1.82) and efficacy limits (2.32, 2.05, 1.91, 1.82), with expected sample sizes per arm of 92.9 under $H_0$ and 104.9 under $H_1$.
 
 For a second setting considering, as in the two-look example of @Wason2015 [Section 2.6],
@@ -89,6 +91,8 @@ des.t
 des.z$ess
 # [1] 12.10628 16.28719 16.50526
 ```
+
+*Output obtained with OptGS 1.2; the design values used below are hard-coded, so that the results do not depend on later versions of OptGS.*
 
 The design has 9 participants per arm and look (at most 18 per arm), futility limits (0.4, 1.6) and efficacy limits (3.17, 1.6) with a known variance, and (0.4, 1.65) and (3.81, 1.65) with an unknown variance, the group size and the expected sample sizes per arm (12.1 under $H_0$ and 16.3 under $H_1$) being those of the known variance design.
 
@@ -134,6 +138,16 @@ The following code defines:
 library(MAMSS)
 
 # settings
+# OptGS designs (hard-coded from the output of optgs above)
+des.known = list(groupsize = 50,
+                 futility  = c(-0.267249424587006, 0.646638959713451, 1.294948629954326, 1.820645050878882),
+                 efficacy  = c(2.31557519199242, 2.05325120558565, 1.91380293228405, 1.82064505087888))
+des.z     = list(groupsize = 9,
+                 futility  = c(0.396373293107655, 1.603349675754821),
+                 efficacy  = c(3.16618254624490, 1.60334967575482))
+des.t     = list(groupsize = 9,
+                 futility  = c(0.403627544301068, 1.646583288784897),
+                 efficacy  = c(3.8085744124875, 1.6465832887849))
 des_case = list(known = list(z = des.known), unknown = list(z = des.z, t = des.t)) # design per case and test
 
 # distribution parameters per case (C, then T compared to C)
@@ -271,6 +285,8 @@ des.md$overallResults[, c("overallReject", "expectedNumberOfSubjectsH1")]
 # 1     0.9023749                   107.8891
 ```
 
+*Output obtained with lrstat 0.3.4; the design values used below are hard-coded, so that the results do not depend on later versions of lrstat.*
+
 The design has 16 participants per arm and look (at most 128 participants) and efficacy limits (3.750, 2.540, 2.016, 1.720), with a power of 0.902 and an expected total sample size of 107.9 under $H_1$.
 
 For a second setting considering, as in Example 1 of `getDesignMeanRatioEquiv` (ratio of means),
@@ -296,6 +312,8 @@ des.mr$overallResults[, c("overallReject", "expectedNumberOfSubjectsH1")]
 #   overallReject expectedNumberOfSubjectsH1
 # 1     0.9032619                   87.60666
 ```
+
+*Output obtained with lrstat 0.3.4; the design values used below are hard-coded, so that the results do not depend on later versions of lrstat.*
 
 The design has 13 participants per arm and look (at most 104 participants) and the same efficacy limits, with a power of 0.903 and an expected total sample size of 87.6 under $H_1$.
 
@@ -344,6 +362,10 @@ The following code redefines `des_case`, `par_case` and `run.fun` of the OptGS s
 library(MAMSS)
 
 # settings
+# lrstat designs (hard-coded from the output of getDesignMeanDiffEquiv and getDesignMeanRatioEquiv above)
+lim.lrstat  = c(3.74955183720612, 2.53994206943562, 2.01606964515472, 1.72017745535197)
+des.md      = list(byStageResults = data.frame(numberOfSubjects = c(32, 64, 96, 128), efficacyBounds = lim.lrstat))
+des.mr      = list(byStageResults = data.frame(numberOfSubjects = c(26, 52, 78, 104), efficacyBounds = lim.lrstat))
 des_case    = list(diff = des.md, ratio = des.mr) # design per case
 margin_case = c(diff = 1.3, ratio = log(1.25))    # equivalence margin per case (log scale for the ratio)
 

@@ -39,8 +39,7 @@ The strategy we suggest consists of
     [`parallel::detectCores()`](https://rdrr.io/r/parallel/detectCores.html)),
     the number of CPUs of the computer of interest,
   - argument `extended` set to `1` or larger (check
-    [`?mamss`](https://mamss-dev.github.io/MAMSS/reference/mamss.md) for
-    details),
+    [`?mamss`](../../reference/mamss.md) for details),
 - saving the `mamss` output as RData files with the function `save`
   under a name specific to the task of each computer (such as the first
   or last seed evaluated by each computer),
