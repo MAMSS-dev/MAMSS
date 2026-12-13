@@ -27,8 +27,9 @@ fut.arm.dtl(stats, look, lim, n.keep, alternative, active = NULL)
 - lim:
 
   the futility cut-off values, either a vector of length J or a J x
-  n.target matrix (see [fut.arm.simple](fut.arm.simple.md)), defined,
-  for example, by using
+  n.target matrix (see
+  [fut.arm.simple](https://mamss-dev.github.io/MAMSS/reference/fut.arm.simple.md)),
+  defined, for example, by using
   [mams](https://tjaki.github.io/MAMS/reference/MAMS.html) with
   `method = "dtl"`. In the 'drop the loser' setting, only the last look
   should have a non-NA limit value.
@@ -60,7 +61,7 @@ parameter, if futility is declared.
 
 ## See also
 
-[fut.arm.simple](fut.arm.simple.md)
+[fut.arm.simple](https://mamss-dev.github.io/MAMSS/reference/fut.arm.simple.md)
 
 ## Examples
 

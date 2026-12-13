@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>Sample size calculation:
+<title>Sample size determination:
 Three-Arm Three-Stage Cox regression [S] • MAMSS</title>
 <!-- favicons --><link rel="icon" type="image/png" sizes="96x96" href="../../favicon-96x96.png">
 <link rel="icon" type="”image/svg+xml”" href="../../favicon.svg">
@@ -17,7 +17,7 @@ Three-Arm Three-Stage Cox regression [S] • MAMSS</title>
 <script src="../../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../../deps/headroom-0.11.0/headroom.min.js"></script><script src="../../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../../deps/search-1.0.0/fuse.min.js"></script><script src="../../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../../pkgdown.js"></script><link href="../../extra.css" rel="stylesheet">
-<meta property="og:title" content="Sample size calculation:
+<meta property="og:title" content="Sample size determination:
 Three-Arm Three-Stage Cox regression [S]">
 <style>table { font-size: 0.8em; }</style>
 </head>
@@ -29,7 +29,7 @@ Three-Arm Three-Stage Cox regression [S]">
 
     <a class="navbar-brand me-2" href="../../index.html">MAMSS</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.9.3</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.9.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -48,8 +48,8 @@ Three-Arm Three-Stage Cox regression [S]">
   </ul>
 </li>
 <li class="active nav-item dropdown">
-  <button class="nav-link dropdown-toggle" type="button" id="dropdown-sample-size-calculation" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Sample size calculation</button>
-  <ul class="dropdown-menu" aria-labelledby="dropdown-sample-size-calculation">
+  <button class="nav-link dropdown-toggle" type="button" id="dropdown-sample-size-determination" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Sample size determination</button>
+  <ul class="dropdown-menu" aria-labelledby="dropdown-sample-size-determination">
 <li><h6 class="dropdown-header" data-toc-skip>([S] superiority, [NI] non-inferiority, [E] equivalence)</h6></li>
     <li><hr class="dropdown-divider"></li>
     <li><a class="dropdown-item" href="../../articles/web_only/ssc-gaussian.html">  Two-arm one-stage difference in means [S]</a></li>
@@ -63,15 +63,15 @@ Three-Arm Three-Stage Cox regression [S]">
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Single-Stage (Fixed)</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoint (Dunnett test) [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoint [NI]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoints (Dunnett test) [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoints [NI]</a></li>
     <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mass-pairwise.html">    Continuous endpoint [S]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Two-Arm Multi-Stage (Group-Sequential)</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoint [S+E]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoint [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoint [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoints [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoints [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoints [S+E]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Multi-Stage</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
@@ -81,7 +81,7 @@ Three-Arm Three-Stage Cox regression [S]">
     <li><a class="dropdown-item" href="../../articles/web_only/mams-dtl.html">      Drop-The-Losers [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-simultaneous.html">      Simultaneous stopping rules [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/ancova.html">      Simultaneous stopping rules (ANCOVA) [S]</a></li>
-    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparison (Contrasts)</h6></li>
+    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-mamsap.html">    MAMSAP [S]</a></li>
   </ul>
 </li>
@@ -103,7 +103,7 @@ Three-Arm Three-Stage Cox regression [S]">
 
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
-      <img src="../../logo.png" class="logo" alt=""><h1>Sample size calculation:
+      <img src="../../logo.png" class="logo" alt=""><h1>Sample size determination:
 Three-Arm Three-Stage Cox regression [S]</h1>
             
       
@@ -203,7 +203,7 @@ and
 so that participants in the control arm have a mean survival of 19.4
 days and a 77% probability of an event by day 28:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va">MAMSS</span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mamss-dev.github.io/MAMSS/">MAMSS</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/therneau/survival" class="external-link">survival</a></span><span class="op">)</span></span>
 <span><span class="va">cutoff</span> <span class="op">=</span> <span class="fl">28</span></span>
 <span><span class="va">J</span>       <span class="op">=</span> <span class="fl">3</span></span>
@@ -237,7 +237,7 @@ of follow-up denoted by the grey vertical line):</p>
 <p><img src="ssc-weibull_files/figure-html/unnamed-chunk-3-1.png" class="r-plt" alt="" width="672"></p>
 </div>
 <div class="section level2">
-<h2 id="monte-carlo-sample-size-calculation">Monte Carlo sample size calculation<a class="anchor" aria-label="anchor" href="#monte-carlo-sample-size-calculation"></a>
+<h2 id="monte-carlo-sample-size-determination">Monte Carlo sample size determination<a class="anchor" aria-label="anchor" href="#monte-carlo-sample-size-determination"></a>
 </h2>
 <p>The following code defines</p>
 <ul>
@@ -295,7 +295,7 @@ uncensored times generated by <code>mamss</code>.</p>
 <span>          eff.arm.control <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>lim <span class="op">=</span> <span class="op">-</span><span class="va">u</span><span class="op">)</span>,</span>
 <span>          eff.trial       <span class="op">=</span> <span class="va">eff.trial.any</span>,</span>
 <span>          fut.arm         <span class="op">=</span> <span class="va">fut.arm.simple</span>,</span>
-<span>          fut.arm.control <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>lim <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/rep.html" class="external-link">rep</a></span><span class="op">(</span><span class="op">-</span><span class="va">l</span>, <span class="va">J</span><span class="op">-</span><span class="fl">1</span><span class="op">)</span>, <span class="op">-</span><span class="va">u</span><span class="op">[</span><span class="va">J</span><span class="op">]</span><span class="op">)</span><span class="op">)</span>,</span>
+<span>          fut.arm.control <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>lim <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/rep.html" class="external-link">rep</a></span><span class="op">(</span><span class="va">l</span>, <span class="va">J</span><span class="op">-</span><span class="fl">1</span><span class="op">)</span>, <span class="op">-</span><span class="va">u</span><span class="op">[</span><span class="va">J</span><span class="op">]</span><span class="op">)</span><span class="op">)</span>,</span>
 <span>          fut.trial       <span class="op">=</span> <span class="va">fut.trial.all</span>,</span>
 <span>          alternative     <span class="op">=</span> <span class="st">"less"</span>,</span>
 <span>          H0              <span class="op">=</span> <span class="cn">FALSE</span>,</span>
@@ -327,10 +327,10 @@ under the alternative.</li>
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
 under the null,</li>
 <li>
-<code>power.fun</code>: probability of rejecting the null given
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
-and
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>.</li>
+<code>samplesize.fun</code>: search for the smallest
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+reaching the target power given
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</li>
 </ul>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">calib.fun</span> <span class="op">=</span> <span class="kw">function</span><span class="op">(</span><span class="va">m</span>, <span class="va">stats</span>, <span class="va">R</span>, <span class="va">lo</span>, <span class="va">hi</span>, <span class="va">tol</span> <span class="op">=</span> <span class="fl">0.02</span><span class="op">)</span><span class="op">{</span></span>
@@ -342,7 +342,7 @@ and
 <span>        <span class="op">}</span></span>
 <span>    <span class="va">hi</span></span>
 <span><span class="op">}</span></span>
-<span><span class="va">power.fun</span> <span class="op">=</span> <span class="kw">function</span><span class="op">(</span><span class="va">c</span>, <span class="va">mu</span>, <span class="va">sigma</span>, <span class="va">stats</span>, <span class="va">R</span>, <span class="va">lo</span>, <span class="va">hi</span><span class="op">)</span><span class="op">{</span></span>
+<span><span class="va">samplesize.fun</span> <span class="op">=</span> <span class="kw">function</span><span class="op">(</span><span class="va">c</span>, <span class="va">mu</span>, <span class="va">sigma</span>, <span class="va">stats</span>, <span class="va">R</span>, <span class="va">lo</span>, <span class="va">hi</span><span class="op">)</span><span class="op">{</span></span>
 <span>    <span class="kw">while</span><span class="op">(</span><span class="va">hi</span><span class="op">-</span><span class="va">lo</span><span class="op">&gt;</span><span class="fl">1</span><span class="op">)</span><span class="op">{</span></span>
 <span>        <span class="va">mw</span>     <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/Round.html" class="external-link">floor</a></span><span class="op">(</span><span class="op">(</span><span class="va">lo</span><span class="op">+</span><span class="va">hi</span><span class="op">)</span><span class="op">/</span><span class="fl">2</span><span class="op">)</span></span>
 <span>        <span class="va">powerw</span> <span class="op">=</span> <span class="fu">power.fun</span><span class="op">(</span><span class="fu">run.fun</span><span class="op">(</span><span class="va">mw</span>, <span class="va">c</span>, <span class="va">mu</span>, <span class="va">sigma</span>, <span class="va">stats</span>, <span class="va">R</span><span class="op">)</span><span class="op">)</span></span>
@@ -399,7 +399,7 @@ The search on
 proceeds in the same way, under the alternative, keeping the half in
 which the power crosses 0.9:</p>
 <div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="va">m</span> <span class="op">=</span> <span class="fu">power.fun</span><span class="op">(</span><span class="va">c</span>, <span class="va">alt.mu</span>, <span class="va">alt.sigma</span>, <span class="va">stats.cox.fun</span>, <span class="fl">10000</span>, <span class="fl">10</span>, <span class="fl">100</span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="va">m</span> <span class="op">=</span> <span class="fu">samplesize.fun</span><span class="op">(</span><span class="va">c</span>, <span class="va">alt.mu</span>, <span class="va">alt.sigma</span>, <span class="va">stats.cox.fun</span>, <span class="fl">10000</span>, <span class="fl">10</span>, <span class="fl">100</span><span class="op">)</span></span>
 <span><span class="co">#   c = 2.2125  m = 55  power = 0.9414</span></span>
 <span><span class="co">#   c = 2.2125  m = 32  power = 0.744</span></span>
 <span><span class="co">#   c = 2.2125  m = 43  power = 0.869</span></span>
@@ -497,15 +497,19 @@ experimental arm, we need to flip the signs of our effects so that:</p>
 <p>leading to:</p>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://tjaki.github.io/MAMS/" class="external-link">MAMS</a></span><span class="op">)</span></span>
+<span><span class="fu"><a href="https://rdrr.io/r/base/Random.html" class="external-link">set.seed</a></span><span class="op">(</span><span class="fl">1</span><span class="op">)</span></span>
 <span><span class="va">fit.tite</span> <span class="op">=</span> <span class="fu"><a href="https://tjaki.github.io/MAMS/reference/tite.mams.html" class="external-link">tite.mams</a></span><span class="op">(</span>hr <span class="op">=</span> <span class="fl">1</span><span class="op">/</span><span class="fl">0.6</span>, hr0 <span class="op">=</span> <span class="fl">1</span>, K <span class="op">=</span> <span class="fl">2</span>, J <span class="op">=</span> <span class="fl">3</span>, alpha <span class="op">=</span> <span class="fl">0.025</span>, power <span class="op">=</span> <span class="fl">0.9</span>, r <span class="op">=</span> <span class="fl">1</span><span class="op">:</span><span class="fl">3</span>, r0 <span class="op">=</span> <span class="fl">1</span><span class="op">:</span><span class="fl">3</span>,</span>
 <span>                     ushape <span class="op">=</span> <span class="st">"obf"</span>, lshape <span class="op">=</span> <span class="st">"fixed"</span>, lfix <span class="op">=</span> <span class="op">-</span><span class="fl">0.25</span><span class="op">)</span></span>
 <span><span class="op">-</span><span class="va">fit.tite</span><span class="op">$</span><span class="va">u</span></span>
-<span><span class="co"># [1] -3.876339 -2.740986 -2.238005</span></span>
+<span><span class="co"># [1] -3.875777 -2.740588 -2.237681</span></span>
 <span><span class="va">fit.tite</span><span class="op">$</span><span class="va">n</span></span>
 <span><span class="co"># [1] 32</span></span>
 <span><span class="va">p.event</span> <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span>C <span class="op">=</span> <span class="fl">1</span><span class="op">-</span><span class="fu"><a href="https://rdrr.io/r/base/Log.html" class="external-link">exp</a></span><span class="op">(</span><span class="op">-</span><span class="fl">0.01</span><span class="op">*</span><span class="va">cutoff</span><span class="op">^</span><span class="fl">1.5</span><span class="op">)</span>, T1 <span class="op">=</span> <span class="fl">1</span><span class="op">-</span><span class="fu"><a href="https://rdrr.io/r/base/Log.html" class="external-link">exp</a></span><span class="op">(</span><span class="op">-</span><span class="fl">0.6</span><span class="op">*</span><span class="fl">0.01</span><span class="op">*</span><span class="va">cutoff</span><span class="op">^</span><span class="fl">1.5</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="va">fit.tite</span><span class="op">$</span><span class="va">n</span><span class="op">*</span><span class="fu"><a href="https://rdrr.io/r/base/sum.html" class="external-link">sum</a></span><span class="op">(</span><span class="fl">1</span><span class="op">/</span><span class="va">p.event</span><span class="op">)</span><span class="op">/</span><span class="fl">2</span></span>
 <span><span class="co"># [1] 47.87406</span></span></code></pre></div>
+<p><em>Output obtained with MAMS 3.0.3; the design values used below are
+hard-coded, so that the results do not depend on later versions of
+MAMS.</em></p>
 <p>We can note that</p>
 <ul>
 <li>
@@ -527,11 +531,12 @@ can easily be obtained with <code>mamss</code>
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">m = 48</annotation></semantics></math>,
 efficacy limits <code>-fit.tite$u</code>):</p>
 <div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="va">h0</span> <span class="op">=</span> <span class="fu">run.fun</span><span class="op">(</span><span class="fl">48</span>, <span class="va">fit.tite</span><span class="op">$</span><span class="va">u</span><span class="op">[</span><span class="fl">3</span><span class="op">]</span>, <span class="va">null.mu</span>, <span class="va">null.sigma</span>, <span class="va">stats.cox.fun</span>, <span class="fl">50000</span><span class="op">)</span></span>
-<span><span class="va">h1</span> <span class="op">=</span> <span class="fu">run.fun</span><span class="op">(</span><span class="fl">48</span>, <span class="va">fit.tite</span><span class="op">$</span><span class="va">u</span><span class="op">[</span><span class="fl">3</span><span class="op">]</span>, <span class="va">alt.mu</span>, <span class="va">alt.sigma</span>, <span class="va">stats.cox.fun</span>, <span class="fl">50000</span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="va">u.tite</span> <span class="op">=</span> <span class="fl">2.237681</span>    <span class="co"># fit.tite$u[3]</span></span>
+<span><span class="va">h0</span> <span class="op">=</span> <span class="fu">run.fun</span><span class="op">(</span><span class="fl">48</span>, <span class="va">u.tite</span>, <span class="va">null.mu</span>, <span class="va">null.sigma</span>, <span class="va">stats.cox.fun</span>, <span class="fl">50000</span><span class="op">)</span></span>
+<span><span class="va">h1</span> <span class="op">=</span> <span class="fu">run.fun</span><span class="op">(</span><span class="fl">48</span>, <span class="va">u.tite</span>, <span class="va">alt.mu</span>, <span class="va">alt.sigma</span>, <span class="va">stats.cox.fun</span>, <span class="fl">50000</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span>fwer <span class="op">=</span> <span class="fu">fwer.fun</span><span class="op">(</span><span class="va">h0</span><span class="op">)</span>, power <span class="op">=</span> <span class="fu">power.fun</span><span class="op">(</span><span class="va">h1</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="co">#    fwer   power</span></span>
-<span><span class="co"># 0.02524 0.90432</span></span></code></pre></div>
+<span><span class="co"># 0.02524 0.90438</span></span></code></pre></div>
 <p>Both approaches agree as, in this setting, the CLT approximation
 applies.</p>
 </div>

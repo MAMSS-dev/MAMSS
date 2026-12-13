@@ -64,6 +64,10 @@ fit.dtl
 # Expected sample size:                              481.000
 ```
 
+*Output obtained with MAMS 3.0.3; the design values used below are
+hard-coded, so that the results do not depend on later versions of
+MAMS.*
+
 The design has $u_{3} = 2.197$ and 37 participants per arm and stage
 (481 in total).
 

@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Two-Arm Multi-Stage:
-Continuous - OptGS and lrstat [S+E] • MAMSS</title>
+Continuous endpoints [S+E] • MAMSS</title>
 <!-- favicons --><link rel="icon" type="image/png" sizes="96x96" href="../../favicon-96x96.png">
 <link rel="icon" type="”image/svg+xml”" href="../../favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
@@ -18,7 +18,7 @@ Continuous - OptGS and lrstat [S+E] • MAMSS</title>
 <link href="../../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../../deps/headroom-0.11.0/headroom.min.js"></script><script src="../../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../../deps/search-1.0.0/fuse.min.js"></script><script src="../../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../../pkgdown.js"></script><link href="../../extra.css" rel="stylesheet">
 <meta property="og:title" content="Two-Arm Multi-Stage:
-Continuous - OptGS and lrstat [S+E]">
+Continuous endpoints [S+E]">
 <style>table { font-size: 0.8em; }</style>
 </head>
 <body>
@@ -29,7 +29,7 @@ Continuous - OptGS and lrstat [S+E]">
 
     <a class="navbar-brand me-2" href="../../index.html">MAMSS</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.9.3</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.9.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -48,8 +48,8 @@ Continuous - OptGS and lrstat [S+E]">
   </ul>
 </li>
 <li class="nav-item dropdown">
-  <button class="nav-link dropdown-toggle" type="button" id="dropdown-sample-size-calculation" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Sample size calculation</button>
-  <ul class="dropdown-menu" aria-labelledby="dropdown-sample-size-calculation">
+  <button class="nav-link dropdown-toggle" type="button" id="dropdown-sample-size-determination" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Sample size determination</button>
+  <ul class="dropdown-menu" aria-labelledby="dropdown-sample-size-determination">
 <li><h6 class="dropdown-header" data-toc-skip>([S] superiority, [NI] non-inferiority, [E] equivalence)</h6></li>
     <li><hr class="dropdown-divider"></li>
     <li><a class="dropdown-item" href="../../articles/web_only/ssc-gaussian.html">  Two-arm one-stage difference in means [S]</a></li>
@@ -63,15 +63,15 @@ Continuous - OptGS and lrstat [S+E]">
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Single-Stage (Fixed)</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoint (Dunnett test) [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoint [NI]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/mass-dunnett.html">    Continuous endpoints (Dunnett test) [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/ni-negbin.html">    Count endpoints [NI]</a></li>
     <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mass-pairwise.html">    Continuous endpoint [S]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Two-Arm Multi-Stage (Group-Sequential)</h6></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoint [S+E]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoint [S]</a></li>
-    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoint [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-binary.html">  Binary endpoints [S+E]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-count.html">  Counts endpoints [S]</a></li>
+    <li><a class="dropdown-item" href="../../articles/web_only/gsd-continuous.html">  Continuous endpoints [S+E]</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Multi-Arm Multi-Stage</h6></li>
     <li><h6 class="dropdown-header" data-toc-skip>  Shared control</h6></li>
@@ -81,7 +81,7 @@ Continuous - OptGS and lrstat [S+E]">
     <li><a class="dropdown-item" href="../../articles/web_only/mams-dtl.html">      Drop-The-Losers [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-simultaneous.html">      Simultaneous stopping rules [S]</a></li>
     <li><a class="dropdown-item" href="../../articles/web_only/ancova.html">      Simultaneous stopping rules (ANCOVA) [S]</a></li>
-    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparison (Contrasts)</h6></li>
+    <li><h6 class="dropdown-header" data-toc-skip>  All pairwise comparisons (Contrasts)</h6></li>
     <li><a class="dropdown-item" href="../../articles/web_only/mams-mamsap.html">    MAMSAP [S]</a></li>
   </ul>
 </li>
@@ -104,7 +104,7 @@ Continuous - OptGS and lrstat [S+E]">
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
       <img src="../../logo.png" class="logo" alt=""><h1>Two-Arm Multi-Stage:
-Continuous - OptGS and lrstat [S+E]</h1>
+Continuous endpoints [S+E]</h1>
             
       
 
@@ -181,7 +181,7 @@ approximation of the statistic with a known variance.</li>
 normal statistics with a known variance.</p>
 </div>
 <div class="section level2">
-<h2 id="optgs">2 OptGS<a class="anchor" aria-label="anchor" href="#optgs"></a>
+<h2 id="optgs-r-package">2 OptGS R package<a class="anchor" aria-label="anchor" href="#optgs-r-package"></a>
 </h2>
 <div class="section level3">
 <h3 id="design">2.1 Design<a class="anchor" aria-label="anchor" href="#design"></a>
@@ -231,6 +231,9 @@ as follows:</p>
 <span><span class="co"># Max sample-size: 200</span></span>
 <span><span class="va">des.known</span><span class="op">$</span><span class="va">ess</span></span>
 <span><span class="co"># [1]  92.93856 104.94725 122.11072</span></span></code></pre></div>
+<p><em>Output obtained with OptGS 1.2; the design values used below are
+hard-coded, so that the results do not depend on later versions of
+OptGS.</em></p>
 <p>The design has 50 participants per arm and look (at most 200 per
 arm), futility limits (-0.27, 0.65, 1.29, 1.82) and efficacy limits
 (2.32, 2.05, 1.91, 1.82), with expected sample sizes per arm of 92.9
@@ -292,6 +295,9 @@ as follows:</p>
 <span><span class="co"># Max sample-size: 18</span></span>
 <span><span class="va">des.z</span><span class="op">$</span><span class="va">ess</span></span>
 <span><span class="co"># [1] 12.10628 16.28719 16.50526</span></span></code></pre></div>
+<p><em>Output obtained with OptGS 1.2; the design values used below are
+hard-coded, so that the results do not depend on later versions of
+OptGS.</em></p>
 <p>The design has 9 participants per arm and look (at most 18 per arm),
 futility limits (0.4, 1.6) and efficacy limits (3.17, 1.6) with a known
 variance, and (0.4, 1.65) and (3.81, 1.65) with an unknown variance, the
@@ -363,9 +369,19 @@ and under
 (<code>H0 = TRUE</code>, setting the difference T-C to 0).</li>
 </ul>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va">MAMSS</span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mamss-dev.github.io/MAMSS/">MAMSS</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># settings</span></span>
+<span><span class="co"># OptGS designs (hard-coded from the output of optgs above)</span></span>
+<span><span class="va">des.known</span> <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>groupsize <span class="op">=</span> <span class="fl">50</span>,</span>
+<span>                 futility  <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="op">-</span><span class="fl">0.267249424587006</span>, <span class="fl">0.646638959713451</span>, <span class="fl">1.294948629954326</span>, <span class="fl">1.820645050878882</span><span class="op">)</span>,</span>
+<span>                 efficacy  <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">2.31557519199242</span>, <span class="fl">2.05325120558565</span>, <span class="fl">1.91380293228405</span>, <span class="fl">1.82064505087888</span><span class="op">)</span><span class="op">)</span></span>
+<span><span class="va">des.z</span>     <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>groupsize <span class="op">=</span> <span class="fl">9</span>,</span>
+<span>                 futility  <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0.396373293107655</span>, <span class="fl">1.603349675754821</span><span class="op">)</span>,</span>
+<span>                 efficacy  <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">3.16618254624490</span>, <span class="fl">1.60334967575482</span><span class="op">)</span><span class="op">)</span></span>
+<span><span class="va">des.t</span>     <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>groupsize <span class="op">=</span> <span class="fl">9</span>,</span>
+<span>                 futility  <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0.403627544301068</span>, <span class="fl">1.646583288784897</span><span class="op">)</span>,</span>
+<span>                 efficacy  <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">3.8085744124875</span>, <span class="fl">1.6465832887849</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="va">des_case</span> <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>known <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>z <span class="op">=</span> <span class="va">des.known</span><span class="op">)</span>, unknown <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>z <span class="op">=</span> <span class="va">des.z</span>, t <span class="op">=</span> <span class="va">des.t</span><span class="op">)</span><span class="op">)</span> <span class="co"># design per case and test</span></span>
 <span></span>
 <span><span class="co"># distribution parameters per case (C, then T compared to C)</span></span>
@@ -608,7 +624,7 @@ underestimate it; over all trials, the mean estimate is 1.12.</p>
 </div>
 </div>
 <div class="section level2">
-<h2 id="lrstat">3 lrstat<a class="anchor" aria-label="anchor" href="#lrstat"></a>
+<h2 id="lrstat-r-package">3 lrstat R package<a class="anchor" aria-label="anchor" href="#lrstat-r-package"></a>
 </h2>
 <div class="section level3">
 <h3 id="design-1">3.1 Design<a class="anchor" aria-label="anchor" href="#design-1"></a>
@@ -653,6 +669,9 @@ with O’Brien-Fleming type
 <span><span class="va">des.md</span><span class="op">$</span><span class="va">overallResults</span><span class="op">[</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"overallReject"</span>, <span class="st">"expectedNumberOfSubjectsH1"</span><span class="op">)</span><span class="op">]</span></span>
 <span><span class="co">#   overallReject expectedNumberOfSubjectsH1</span></span>
 <span><span class="co"># 1     0.9023749                   107.8891</span></span></code></pre></div>
+<p><em>Output obtained with lrstat 0.3.4; the design values used below
+are hard-coded, so that the results do not depend on later versions of
+lrstat.</em></p>
 <p>The design has 16 participants per arm and look (at most 128
 participants) and efficacy limits (3.750, 2.540, 2.016, 1.720), with a
 power of 0.902 and an expected total sample size of 107.9 under
@@ -699,6 +718,9 @@ with O’Brien-Fleming type
 <span><span class="va">des.mr</span><span class="op">$</span><span class="va">overallResults</span><span class="op">[</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"overallReject"</span>, <span class="st">"expectedNumberOfSubjectsH1"</span><span class="op">)</span><span class="op">]</span></span>
 <span><span class="co">#   overallReject expectedNumberOfSubjectsH1</span></span>
 <span><span class="co"># 1     0.9032619                   87.60666</span></span></code></pre></div>
+<p><em>Output obtained with lrstat 0.3.4; the design values used below
+are hard-coded, so that the results do not depend on later versions of
+lrstat.</em></p>
 <p>The design has 13 participants per arm and look (at most 104
 participants) and the same efficacy limits, with a power of 0.903 and an
 expected total sample size of 87.6 under
@@ -780,9 +802,13 @@ outcome when <code>log.scale = TRUE</code>,</li>
 given case, hypothesis, design and test.</li>
 </ul>
 <div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va">MAMSS</span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mamss-dev.github.io/MAMSS/">MAMSS</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># settings</span></span>
+<span><span class="co"># lrstat designs (hard-coded from the output of getDesignMeanDiffEquiv and getDesignMeanRatioEquiv above)</span></span>
+<span><span class="va">lim.lrstat</span>  <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">3.74955183720612</span>, <span class="fl">2.53994206943562</span>, <span class="fl">2.01606964515472</span>, <span class="fl">1.72017745535197</span><span class="op">)</span></span>
+<span><span class="va">des.md</span>      <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>byStageResults <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span>numberOfSubjects <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">32</span>, <span class="fl">64</span>, <span class="fl">96</span>, <span class="fl">128</span><span class="op">)</span>, efficacyBounds <span class="op">=</span> <span class="va">lim.lrstat</span><span class="op">)</span><span class="op">)</span></span>
+<span><span class="va">des.mr</span>      <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>byStageResults <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span>numberOfSubjects <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">26</span>, <span class="fl">52</span>, <span class="fl">78</span>, <span class="fl">104</span><span class="op">)</span>, efficacyBounds <span class="op">=</span> <span class="va">lim.lrstat</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="va">des_case</span>    <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span>diff <span class="op">=</span> <span class="va">des.md</span>, ratio <span class="op">=</span> <span class="va">des.mr</span><span class="op">)</span> <span class="co"># design per case</span></span>
 <span><span class="va">margin_case</span> <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span>diff <span class="op">=</span> <span class="fl">1.3</span>, ratio <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/Log.html" class="external-link">log</a></span><span class="op">(</span><span class="fl">1.25</span><span class="op">)</span><span class="op">)</span>    <span class="co"># equivalence margin per case (log scale for the ratio)</span></span>
 <span></span>

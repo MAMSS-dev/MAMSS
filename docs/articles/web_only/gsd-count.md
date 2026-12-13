@@ -1,4 +1,4 @@
-# Two-Arm Multi-Stage: Counts - rpact \[S\]
+# Two-Arm Multi-Stage: Count endpoint \[S\]
 
 ## 1 Context
 
@@ -69,6 +69,10 @@ round(c(power = sum(nb.H1$rejectPerStage), alpha = sum(nb.H0$rejectPerStage)), 4
 #  power  alpha 
 # 0.8000 0.0218 
 ```
+
+*Output obtained with rpact 5.0.0; the design values used below are
+hard-coded, so that the results do not depend on later versions of
+rpact.*
 
 rpact gives 79, 138 and 197 participants per arm at the three looks (394
 in total, sample sizes being rounded), with efficacy limits
@@ -219,9 +223,10 @@ We can note that
 - **Power** ($H_{1}$): the power (0.805) and the stopping probabilities
   at looks 2 and 3, and for futility, agree with rpact.
 - **First look** (79 participants per arm): the probability of stopping
-  for efficacy is larger than reported by rpact, under $H_{1}$ (0.076
-  against 0.069) and under $H_{0}$ (0.0010 against 0.0004), the normal
-  approximation being less accurate at the first look.
+  for efficacy is slighly larger than reported by rpact, under $H_{1}$
+  (0.076 against 0.069) and under $H_{0}$ (0.0010 against 0.0004),
+  possibly due to the normal approximation being less accurate at the
+  first look.
 - **Type I error rate**: without futility stops, it is 0.028, above
   $\alpha = 0.025$; with the non-binding futility stops, it is 0.024.
 - **Last look**: `mamss` counts as futility the trials ending without a
@@ -253,7 +258,7 @@ plot(sim.est, which = 6, ask = FALSE)
 ![](figures/gsd-count-estimates.png)
 
 Trials stopping for efficacy at look 1 overestimate the effect of T
-(mean log rate ratio of -0.82, for a true value of -0.41); over all
+(mean log rate ratio of -0.82, for a true value of -0.41). Over all
 trials, the mean estimate (-0.42) is close to the true value.
 
 ## References

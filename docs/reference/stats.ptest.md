@@ -18,7 +18,8 @@ stats.ptest(data, outcome, group)
 - data:
 
   the 'MAMSS' ingredient '`data`', a data frame containing the variables
-  described in arguments '`model`' and '`var`' of [mamss](mamss.md).
+  described in arguments '`model`' and '`var`' of
+  [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md).
 
 - outcome:
 

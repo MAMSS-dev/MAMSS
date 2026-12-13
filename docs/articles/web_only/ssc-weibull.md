@@ -1,4 +1,4 @@
-# Sample size calculation: Three-Arm Three-Stage Cox regression \[S\]
+# Sample size determination: Three-Arm Three-Stage Cox regression \[S\]
 
 ## Context
 
@@ -89,7 +89,7 @@ follow-up denoted by the grey vertical line):
 
 ![](ssc-weibull_files/figure-html/unnamed-chunk-3-1.png)
 
-## Monte Carlo sample size calculation
+## Monte Carlo sample size determination
 
 The following code defines
 
@@ -137,7 +137,7 @@ run.fun = function(m, c, coef.mu, coef.sigma, stats, R){
           eff.arm.control = list(lim = -u),
           eff.trial       = eff.trial.any,
           fut.arm         = fut.arm.simple,
-          fut.arm.control = list(lim = c(rep(-l, J-1), -u[J])),
+          fut.arm.control = list(lim = c(rep(l, J-1), -u[J])),
           fut.trial       = fut.trial.all,
           alternative     = "less",
           H0              = FALSE,
@@ -159,7 +159,8 @@ To define a design defined, in this case, by the efficacy limits
 The following code defines the functions linked to both steps:
 
 - `calib.fun`: calibration of $c$ under the null,
-- `power.fun`: probability of rejecting the null given $c$ and $m$.
+- `samplesize.fun`: search for the smallest $m$ reaching the target
+  power given $c$.
 
 ``` r
 calib.fun = function(m, stats, R, lo, hi, tol = 0.02){
@@ -171,7 +172,7 @@ calib.fun = function(m, stats, R, lo, hi, tol = 0.02){
         }
     hi
 }
-power.fun = function(c, mu, sigma, stats, R, lo, hi){
+samplesize.fun = function(c, mu, sigma, stats, R, lo, hi){
     while(hi-lo>1){
         mw     = floor((lo+hi)/2)
         powerw = power.fun(run.fun(mw, c, mu, sigma, stats, R))
@@ -212,7 +213,7 @@ $m \in \lbrack 10,100\rbrack$ proceeds in the same way, under the
 alternative, keeping the half in which the power crosses 0.9:
 
 ``` r
-m = power.fun(c, alt.mu, alt.sigma, stats.cox.fun, 10000, 10, 100)
+m = samplesize.fun(c, alt.mu, alt.sigma, stats.cox.fun, 10000, 10, 100)
 #   c = 2.2125  m = 55  power = 0.9414
 #   c = 2.2125  m = 32  power = 0.744
 #   c = 2.2125  m = 43  power = 0.869
@@ -292,16 +293,21 @@ leading to:
 
 ``` r
 library(MAMS)
+set.seed(1)
 fit.tite = tite.mams(hr = 1/0.6, hr0 = 1, K = 2, J = 3, alpha = 0.025, power = 0.9, r = 1:3, r0 = 1:3,
                      ushape = "obf", lshape = "fixed", lfix = -0.25)
 -fit.tite$u
-# [1] -3.876339 -2.740986 -2.238005
+# [1] -3.875777 -2.740588 -2.237681
 fit.tite$n
 # [1] 32
 p.event = c(C = 1-exp(-0.01*cutoff^1.5), T1 = 1-exp(-0.6*0.01*cutoff^1.5))
 fit.tite$n*sum(1/p.event)/2
 # [1] 47.87406
 ```
+
+*Output obtained with MAMS 3.0.3; the design values used below are
+hard-coded, so that the results do not depend on later versions of
+MAMS.*
 
 We can note that
 
@@ -319,11 +325,12 @@ easily be obtained with `mamss` ($m = 48$, efficacy limits
 `-fit.tite$u`):
 
 ``` r
-h0 = run.fun(48, fit.tite$u[3], null.mu, null.sigma, stats.cox.fun, 50000)
-h1 = run.fun(48, fit.tite$u[3], alt.mu, alt.sigma, stats.cox.fun, 50000)
+u.tite = 2.237681    # fit.tite$u[3]
+h0 = run.fun(48, u.tite, null.mu, null.sigma, stats.cox.fun, 50000)
+h1 = run.fun(48, u.tite, alt.mu, alt.sigma, stats.cox.fun, 50000)
 c(fwer = fwer.fun(h0), power = power.fun(h1))
 #    fwer   power
-# 0.02524 0.90432
+# 0.02524 0.90438
 ```
 
 Both approaches agree as, in this setting, the CLT approximation

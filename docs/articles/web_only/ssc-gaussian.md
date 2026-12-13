@@ -1,4 +1,4 @@
-# Sample size calculation: Two-Arm One-Stage difference in means \[S\]
+# Sample size determination: Two-Arm One-Stage difference in means \[S\]
 
 ## Context
 

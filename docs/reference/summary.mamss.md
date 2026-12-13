@@ -2,8 +2,8 @@
 
 Summary method function for objects of class 'mamss'. It returns an
 object of class 'summary.mamss', printed by
-[print.summary.mamss](print.summary.mamss.md), whose tables can be saved
-and reused.
+[print.summary.mamss](https://mamss-dev.github.io/MAMSS/reference/print.summary.mamss.md),
+whose tables can be saved and reused.
 
 ## Usage
 
@@ -17,7 +17,7 @@ summary(object, extended = NULL, ...)
 - object:
 
   An object of class 'mamss' (i.e., output of the function
-  [mamss](mamss.md)).
+  [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md)).
 
 - extended:
 
@@ -27,7 +27,8 @@ summary(object, extended = NULL, ...)
   probabilities per look, the distribution of the sample size per group
   and the stopping scenarios) should be returned. Default to `NULL`, in
   which case the extended output is returned if the argument `extended`
-  of [mamss](mamss.md) used when generating `object` was larger than 0.
+  of [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md) used
+  when generating `object` was larger than 0.
 
 - ...:
 
@@ -38,20 +39,21 @@ summary(object, extended = NULL, ...)
 An object of class 'summary.mamss', i.e. a list with the elements
 `call`, `n.sim` (number of Monte Carlo trials), `variables`, `model`,
 `beta`, `target` (contrast matrix and target values, only when `which`
-of [mamss](mamss.md) is a contrast matrix), `group` (sample size per
-look and arm), `limits` (stopping limits per look, if available),
-`extended` (0 or 1), `dropout` (logical, whether a dropout function was
-used), `cumulative` (lists `efficacy` and `futility` of cumulative
-probabilities per look under H0 and/or H1, `efficacy` including the row
-'... is best' of the first target parameter, except when `which` is a
-contrast matrix), and, for each evaluated hypothesis (`H0` and/or `H1`),
-a list with the elements `target` (with 95% Monte Carlo confidence
-intervals of the efficacy probabilities), `best` (under H1, except when
-`which` is a contrast matrix: probability that the first target is
-declared effective with the best statistic, with its 95% Monte Carlo
-confidence interval) and, if `extended > 0`, `efficacy`, `futility`,
-`sample.sizes` (distribution of the number of recruited and observed
-participants per group, side by side) and `scenario`.
+of [mamss](https://mamss-dev.github.io/MAMSS/reference/mamss.md) is a
+contrast matrix), `group` (sample size per look and arm), `limits`
+(stopping limits per look, if available), `extended` (0 or 1), `dropout`
+(logical, whether a dropout function was used), `cumulative` (lists
+`efficacy` and `futility` of cumulative probabilities per look under H0
+and/or H1, `efficacy` including the row '... is best' of the first
+target parameter, except when `which` is a contrast matrix), and, for
+each evaluated hypothesis (`H0` and/or `H1`), a list with the elements
+`target` (with 95% Monte Carlo confidence intervals of the efficacy
+probabilities), `best` (under H1, except when `which` is a contrast
+matrix: probability that the first target is declared effective with the
+best statistic, with its 95% Monte Carlo confidence interval) and, if
+`extended > 0`, `efficacy`, `futility`, `sample.sizes` (distribution of
+the number of recruited and observed participants per group, side by
+side) and `scenario`.
 
 ## Details
 
@@ -71,8 +73,9 @@ look.
 
 ## See also
 
-[`mamss()`](mamss.md), the function generating S3 objects of class
-'mamss', and [print.summary.mamss](print.summary.mamss.md).
+[`mamss()`](https://mamss-dev.github.io/MAMSS/reference/mamss.md), the
+function generating S3 objects of class 'mamss', and
+[print.summary.mamss](https://mamss-dev.github.io/MAMSS/reference/print.summary.mamss.md).
 
 ## Examples
 

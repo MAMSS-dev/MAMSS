@@ -1,4 +1,4 @@
-# Two-Arm Multi-Stage: Binary - gsDesign, curtailment and lrstat \[S+E\]
+# Two-Arm Multi-Stage: Binary endpoints \[S+E\]
 
 ## 1 Context
 
@@ -30,7 +30,7 @@ three published designs, which differ by their decision rule:
   there is no futility stop. The operating characteristics rely on a
   normal approximation of the statistic with a known variance.
 
-## 2 gsDesign
+## 2 gsDesign R package
 
 ### 2.1 Design
 
@@ -68,6 +68,10 @@ round(colSums(x.integer$upper$prob), 4)
 # [1] 0.0250 0.8025
 ```
 
+*Output obtained with gsDesign 3.11.0; the design values used below are
+hard-coded, so that the results do not depend on later versions of
+gsDesign.*
+
 The design has looks at 219, 329 and 441 participants in total (one
 third on C, two thirds on T), with efficacy limits
 $e = (2.974,2.366,2.013)$.
@@ -104,7 +108,7 @@ library(MAMSS)
 
 # settings
 n.j = c(219, 329, 441)          # total sample size at each look (T:C = 2:1)
-lim = x.integer$upper$bound     # efficacy limits (Design)
+lim = c(2.97406711360846, 2.36610596920737, 2.01298655574436)    # efficacy limits (x.integer$upper$bound)
 
 # distribution parameters (C, then T compared to C)
 par_case = list(binomial = list(var = rBI, coef.mu = c(qlogis(0.2), qlogis(0.1)-qlogis(0.2))))
@@ -196,7 +200,7 @@ We can note that
   larger (0.195 vs 0.165), as the binomial statistic is not yet close to
   normal.
 
-## 3 curtailment
+## 3 curtailment R package
 
 ### 3.1 Design
 
@@ -234,6 +238,10 @@ bounds
 # 4 32      20   17
 # 5 40      24   23
 ```
+
+*Output obtained with curtailment 0.2.6; the design values used below
+are hard-coded, so that the results do not depend on later versions of
+curtailment.*
 
 The design has at most 20 participants per arm (40 in total), with five
 looks after 8, 16, 24, 32 and 40 participants, efficacy limits
@@ -343,7 +351,7 @@ We can note that
 - **Design assumptions**: `mamss` reproduces the exact operating
   characteristics of the curtailed design within Monte Carlo error.
 
-## 4 lrstat: equivalence
+## 4 equivalence (lrstat R package)
 
 ### 4.1 Design
 
@@ -378,6 +386,10 @@ des.rd$overallResults[, c("overallReject", "attainedAlphaH10", "attainedAlphaH20
 #   overallReject attainedAlphaH10 attainedAlphaH20 expectedNumberOfSubjectsH1
 # 1     0.8006725       0.04998856       0.04998856                   342.3567
 ```
+
+*Output obtained with lrstat 0.3.4; the design values used below are
+hard-coded, so that the results do not depend on later versions of
+lrstat.*
 
 The design has looks at 123, 246 and 369 participants in total, i.e.,
 61.5, 123 and 184.5 per arm, rounded up to 62, 123 and 185, with
@@ -416,7 +428,7 @@ code defines:
 ``` r
 # settings
 n.k = c(62, 123, 185)                         # sample size per arm at each look (rounded up)
-lim = des.rd$byStageResults$efficacyBounds    # efficacy limits (Design)
+lim = c(3.20010197162684, 2.14081515769354, 1.69481199012319)    # efficacy limits (des.rd$byStageResults$efficacyBounds)
 
 # distribution parameters (C, then T compared to C), one row of coef.mu per configuration (H1, then T at the margins)
 par_case = list(binomial = list(var = rBI, coef.mu = rbind(H1   = c(qlogis(0.12), 0),
@@ -507,12 +519,9 @@ We can note that
 
 - **Score statistic** (lrstat): the TOST is conservative (type I error
   rates of 0.041 and 0.043) and its power is 0.790.
-- **Wald statistic**: the power (0.804) agrees with lrstat, but the type
-  I error rate at the lower margin is inflated (0.064), as the variance
-  is underestimated when a proportion is close to 0.
-- **Normal approximation**: the normal approximation of lrstat, based on
-  the variance under the assumed probabilities, reflects neither
-  behaviour.
+- **Wald statistic**: its power (0.804) agrees with lrstat, but its type
+  I error rate at the lower margin is inflated (0.064), reflecting a
+  problem of variance estimation when a proportion is close to 0.
 
 ## References
 

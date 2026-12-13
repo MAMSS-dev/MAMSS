@@ -84,6 +84,10 @@ fit.mams
 # Expected sample size:                              101.869
 ```
 
+*Output obtained with MAMS 3.0.3; the design values used below are
+hard-coded, so that the results do not depend on later versions of
+MAMS.*
+
 The design has upper bounds $u = (3.613,2.555,2.086)$, lower bounds
 $l = (0,0,2.086)$ and 12 participants per arm and stage (at most 144 in
 total). With `stats.ztest` (`sigma = 7`), `mamss` reproduces
@@ -145,8 +149,8 @@ The following code defines:
   look of interest, with the treatment group as factor and, optionally,
   the covariates indicated in `covariate` (`data`, `outcome` and `group`
   are *ingredients* described in the [Ingredients
-  section](ingredients.md), and `covariate` is specified in
-  `stats.control`),
+  section](https://mamss-dev.github.io/MAMSS/articles/web_only/ingredients.md),
+  and `covariate` is specified in `stats.control`),
 - `run.fun`: a function running `mamss` for a given case and test (`lm`:
   group only; `ancova`: group and baseline score).
 
@@ -209,7 +213,8 @@ Thus, for case 3 (`par_case$rho06`) for example, we have:
   Ctrl of 5 in D1 and 1 in D2 and D3, and $\beta_{4} = 1.2$,
 - `coef.sigma = log(5.6)`: residual standard deviation
   $\sigma_{\epsilon} = 5.6$ (`NO` has a log link for `sigma`; check the
-  [gamlss distributions section](gamlss.md)).
+  [gamlss distributions
+  section](https://mamss-dev.github.io/MAMSS/articles/web_only/gamlss.md)).
 
 The operating characteristics of the design (12 participants per arm and
 stage) are obtained with 10,000 trials per case, under H1 and under the
