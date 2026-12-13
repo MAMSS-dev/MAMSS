@@ -1,8 +1,8 @@
 ---
-title: "Sample size calculation:\nTwo-Arm One-Stage difference in means [S]"
+title: "Sample size determination:\nTwo-Arm One-Stage difference in means [S]"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{Sample size calculation: Two-Arm One-Stage difference in means [S]}
+  %\VignetteIndexEntry{Sample size determination: Two-Arm One-Stage difference in means [S]}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---

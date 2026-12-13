@@ -7,7 +7,7 @@
 MAMSS can be used in two main ways:
 
 1. **Design evaluation and sensitivity analysis:** Estimate operating characteristics (such as family-wise error rate (FWER), power, expected sample size, estimation bias, and stage-wise stopping probabilities) for any (frequentist) design, whether self-defined or obtained from specialist R packages or publications, thus allowing users to verify published designs and test their robustness when standard assumptions are violated (e.g., unknown or unequal variances, overdispersion, non-normality, or covariate effects).
-2. **Simulation-based sample size calculation:** Determine required sample sizes in standard or complex Multi-Arm Multi-Stage settings where analytical formulas are unavailable, approximate, or rely on assumptions users wish to relax.
+2. **Simulation-based sample size determination:** Determine required sample sizes in standard or complex Multi-Arm Multi-Stage settings where analytical formulas are unavailable, approximate, or rely on assumptions users wish to relax.
 
 ## Key features
 
@@ -27,8 +27,8 @@ Explore the documentation by topic (the tags `[S]`, `[NI]` and `[E]` respectivel
 | **General** | Core components of a `MAMSS` simulation | [MAMSS ingredients](articles/web_only/ingredients.html) |  |
 | | Specifying outcome models with `gamlss` | [gamlss distributions](articles/web_only/gamlss.html) |  |
 | | Running simulations across cores and HPC clusters | [Parallel and cluster computation](articles/web_only/parallelisation.html) |  |
-| **Sample size calculation** | Two-arm single-stage difference in means `[S]` | [Gaussian SSC](articles/web_only/ssc-gaussian.html) |  |
-| | Three-arm three-stage Cox regression `[S]` | [Weibull / Cox SSC](articles/web_only/ssc-weibull.html) | <span style="color:#C04000"><i>[1]</i></span> |
+| **Sample size determination** | Two-arm single-stage difference in means `[S]` | [Gaussian SSD](articles/web_only/ssc-gaussian.html) |  |
+| | Three-arm three-stage Cox regression `[S]` | [Weibull / Cox SSD](articles/web_only/ssc-weibull.html) | <span style="color:#C04000"><i>[1]</i></span> |
 | **Multi-Arm Single-Stage (Fixed)** | Shared control — Continuous endpoint (Dunnett test) `[S]` | [Dunnett test](articles/web_only/mass-dunnett.html) | <span style="color:#C04000"><i>[1]</i></span> <span style="color:#C04000"><i>[2]</i></span> <span style="color:#C04000"><i>[3]</i></span> <span style="color:#C04000"><i>[4]</i></span> <span style="color:#C04000"><i>[5]</i></span> |
 | | Shared control — Count endpoint (negative binomial) `[NI]` | [Negative binomial NI](articles/web_only/ni-negbin.html) | <span style="color:#C04000"><i>[6]</i></span> <span style="color:#C04000"><i>[7]</i></span> |
 | | All pairwise comparisons — Continuous endpoint `[S]` | [All pairwise contrasts](articles/web_only/mass-pairwise.html) | <span style="color:#C04000"><i>[4]</i></span> <span style="color:#C04000"><i>[8]</i></span> <span style="color:#C04000"><i>[9]</i></span> <span style="color:#C04000"><i>[10]</i></span> |

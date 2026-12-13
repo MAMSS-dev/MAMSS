@@ -19,7 +19,7 @@ navbar:
     - text: Parallel and cluster computation
       href: articles/web_only/parallelisation.html
    ssc:
-    text: Sample size calculation
+    text: Sample size determination
     menu:
     - text: "([S] superiority, [NI] non-inferiority, [E] equivalence)"
     - text: -------

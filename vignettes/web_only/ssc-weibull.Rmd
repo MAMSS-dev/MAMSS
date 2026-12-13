@@ -1,8 +1,8 @@
 ---
-title: "Sample size calculation:\nThree-Arm Three-Stage Cox regression [S]"
+title: "Sample size determination:\nThree-Arm Three-Stage Cox regression [S]"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{Sample size calculation: Three-Arm Three-Stage Cox regression [S]}
+  %\VignetteIndexEntry{Sample size determination: Three-Arm Three-Stage Cox regression [S]}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
@@ -83,7 +83,7 @@ abline(v = 28, col = "gray60")
 ```
 
 
-## Monte Carlo sample size calculation
+## Monte Carlo sample size determination
 
 The following code defines 
 
